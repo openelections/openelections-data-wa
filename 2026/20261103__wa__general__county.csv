@@ -449,7 +449,7 @@ Benton,District Court Judge 5,,,Write-in,1152
 Benton,District Court Judge 5,,,Over Votes,0
 Benton,District Court Judge 5,,,Under Votes,29473
 Benton,Commissioner Pos. 2,,,Ballots Cast,44303
-Benton,Commissioner Pos. 2,,,"Roy C. ""Dewey""  Holliday",20192
+Benton,Commissioner Pos. 2,,,"Roy C. ""Dewey"" Holliday",20192
 Benton,Commissioner Pos. 2,,,Micah Valentine,18246
 Benton,Commissioner Pos. 2,,,Write-in,159
 Benton,Commissioner Pos. 2,,,Over Votes,2
@@ -2247,11 +2247,11 @@ Grays Harbor,Sch Dist 65 - McCleary - McCleary School District No. 65 - Bonds,,,
 Grays Harbor,Sch Dist 65 - McCleary - McCleary School District No. 65 - Bonds,,,Rejected,649
 Grays Harbor,Sch Dist 65 - McCleary - McCleary School District No. 65 - Bonds,,,Over Votes,0
 Grays Harbor,Sch Dist 65 - McCleary - McCleary School District No. 65 - Bonds,,,Under Votes,44
-Grays Harbor,Grays Harbor Co. Fire Protection Dist. No.1  -EMS Levy,,,Ballots Cast,985
-Grays Harbor,Grays Harbor Co. Fire Protection Dist. No.1  -EMS Levy,,Nonpartisan,Yes,580
-Grays Harbor,Grays Harbor Co. Fire Protection Dist. No.1  -EMS Levy,,Nonpartisan,No,381
-Grays Harbor,Grays Harbor Co. Fire Protection Dist. No.1  -EMS Levy,,,Over Votes,0
-Grays Harbor,Grays Harbor Co. Fire Protection Dist. No.1  -EMS Levy,,,Under Votes,24
+Grays Harbor,Grays Harbor Co. Fire Protection Dist. No.1 -EMS Levy,,,Ballots Cast,985
+Grays Harbor,Grays Harbor Co. Fire Protection Dist. No.1 -EMS Levy,,Nonpartisan,Yes,580
+Grays Harbor,Grays Harbor Co. Fire Protection Dist. No.1 -EMS Levy,,Nonpartisan,No,381
+Grays Harbor,Grays Harbor Co. Fire Protection Dist. No.1 -EMS Levy,,,Over Votes,0
+Grays Harbor,Grays Harbor Co. Fire Protection Dist. No.1 -EMS Levy,,,Under Votes,24
 Grays Harbor,Fire District 1 - - Levy Lid Lift,,,Ballots Cast,985
 Grays Harbor,Fire District 1 - - Levy Lid Lift,,Nonpartisan,Approved,447
 Grays Harbor,Fire District 1 - - Levy Lid Lift,,Nonpartisan,Rejected,316
@@ -5114,16 +5114,16 @@ Skagit,City of Sedro-Woolley Proposition No. 1 - Annexation into Central Skagit 
 Skagit,City of Sedro-Woolley Proposition No. 1 - Annexation into Central Skagit Rural Partial-County Library District,,,No,952
 Skagit,City of Sedro-Woolley Proposition No. 1 - Annexation into Central Skagit Rural Partial-County Library District,,,Over Votes,0
 Skagit,City of Sedro-Woolley Proposition No. 1 - Annexation into Central Skagit Rural Partial-County Library District,,,Under Votes,445
-Skagit,La Conner School District No. 311 Proposition No. 1 - Educational Facility Modernization and  Technology Levy,,,Ballots Cast,3031
-Skagit,La Conner School District No. 311 Proposition No. 1 - Educational Facility Modernization and  Technology Levy,,,Yes,2034
-Skagit,La Conner School District No. 311 Proposition No. 1 - Educational Facility Modernization and  Technology Levy,,,No,810
-Skagit,La Conner School District No. 311 Proposition No. 1 - Educational Facility Modernization and  Technology Levy,,,Over Votes,0
-Skagit,La Conner School District No. 311 Proposition No. 1 - Educational Facility Modernization and  Technology Levy,,,Under Votes,187
-Skagit,Fire Protection District No. 5 Proposition No. 1 - Authorizing Regular Property  Tax Levy,,,Ballots Cast,1753
-Skagit,Fire Protection District No. 5 Proposition No. 1 - Authorizing Regular Property  Tax Levy,,,Yes,1102
-Skagit,Fire Protection District No. 5 Proposition No. 1 - Authorizing Regular Property  Tax Levy,,,No,511
-Skagit,Fire Protection District No. 5 Proposition No. 1 - Authorizing Regular Property  Tax Levy,,,Over Votes,0
-Skagit,Fire Protection District No. 5 Proposition No. 1 - Authorizing Regular Property  Tax Levy,,,Under Votes,140
+Skagit,La Conner School District No. 311 Proposition No. 1 - Educational Facility Modernization and Technology Levy,,,Ballots Cast,3031
+Skagit,La Conner School District No. 311 Proposition No. 1 - Educational Facility Modernization and Technology Levy,,,Yes,2034
+Skagit,La Conner School District No. 311 Proposition No. 1 - Educational Facility Modernization and Technology Levy,,,No,810
+Skagit,La Conner School District No. 311 Proposition No. 1 - Educational Facility Modernization and Technology Levy,,,Over Votes,0
+Skagit,La Conner School District No. 311 Proposition No. 1 - Educational Facility Modernization and Technology Levy,,,Under Votes,187
+Skagit,Fire Protection District No. 5 Proposition No. 1 - Authorizing Regular Property Tax Levy,,,Ballots Cast,1753
+Skagit,Fire Protection District No. 5 Proposition No. 1 - Authorizing Regular Property Tax Levy,,,Yes,1102
+Skagit,Fire Protection District No. 5 Proposition No. 1 - Authorizing Regular Property Tax Levy,,,No,511
+Skagit,Fire Protection District No. 5 Proposition No. 1 - Authorizing Regular Property Tax Levy,,,Over Votes,0
+Skagit,Fire Protection District No. 5 Proposition No. 1 - Authorizing Regular Property Tax Levy,,,Under Votes,140
 Skamania,Initiative Measure No. IP26-645,,,Ballots Cast,6407
 Skamania,Initiative Measure No. IP26-645,,,Yes,3094
 Skamania,Initiative Measure No. IP26-645,,,No,3134
@@ -6508,8 +6508,8 @@ Walla Walla,Proposition 1 Dixie School District No. 101,,,Levy No,127
 Walla Walla,Proposition 1 Dixie School District No. 101,,,Over Votes,0
 Walla Walla,Proposition 1 Dixie School District No. 101,,,Under Votes,5
 Walla Walla,Prescott Joint Park and Recreation District - Proposition No. 1,,,Ballots Cast,274
-Walla Walla,Prescott Joint Park and Recreation District - Proposition No. 1,,,Levy  Yes,203
-Walla Walla,Prescott Joint Park and Recreation District - Proposition No. 1,,,Levy  No,66
+Walla Walla,Prescott Joint Park and Recreation District - Proposition No. 1,,,Levy Yes,203
+Walla Walla,Prescott Joint Park and Recreation District - Proposition No. 1,,,Levy No,66
 Walla Walla,Prescott Joint Park and Recreation District - Proposition No. 1,,,Over Votes,0
 Walla Walla,Prescott Joint Park and Recreation District - Proposition No. 1,,,Under Votes,5
 Whatcom,Initiative Measure No. IP26-645,,,Ballots Cast,117520
@@ -7088,8 +7088,6 @@ Clark,Legislative District 49 - State Representative Pos. 1,49,,Write-in,166
 Clark,Legislative District 49 - State Representative Pos. 2,49,,Write-in,161
 Columbia,Legislative District 9 - State Representative Pos. 1,9,,Write-in,33
 Columbia,Legislative District 9 - State Representative Pos. 2,9,,Write-in,4
-Columbia,Prescott Joint Park and Recreation District - Proposition No. 1,,,Levy  Yes,4
-Columbia,Prescott Joint Park and Recreation District - Proposition No. 1,,,Levy  No,1
 Kitsap,Legislative District 23 - State Representative Pos. 1,23,,Write-in,1351
 Kitsap,Legislative District 23 - State Representative Pos. 2,23,,Write-in,151
 Kitsap,Legislative District 26 - State Senator,26,,Write-in,63

@@ -53,9 +53,9 @@ Asotin,Clarkston Hts 6,U.S. Senate,,DEM,Maria Cantwell,275
 Asotin,Clarkston Hts 7,U.S. Senate,,DEM,Maria Cantwell,151
 Asotin,S Clarkston 1,U.S. Senate,,DEM,Maria Cantwell,148
 Asotin,S Clarkston 2,U.S. Senate,,DEM,Maria Cantwell,185
-Asotin,W Clarkston 1,U.S. Senate,,DEM,Maria Cantwell,179
-Asotin,W Clarkston 1,U.S. Senate,,DEM,Maria Cantwell,150
-Asotin,W Clarkston 1,U.S. Senate,,DEM,Maria Cantwell,154
+Asotin,W Clarkston 1 501,U.S. Senate,,DEM,Maria Cantwell,179
+Asotin,W Clarkston 1 502,U.S. Senate,,DEM,Maria Cantwell,150
+Asotin,W Clarkston 1 503,U.S. Senate,,DEM,Maria Cantwell,154
 Benton,Richland 105,U.S. Senate,,DEM,Maria Cantwell,91
 Benton,Richland 110,U.S. Senate,,DEM,Maria Cantwell,113
 Benton,Richland 115,U.S. Senate,,DEM,Maria Cantwell,131
@@ -1101,7 +1101,6 @@ King,SIMONDS,U.S. Senate,,DEM,Maria Cantwell,4
 King,WESBO,U.S. Senate,,DEM,Maria Cantwell,26
 King,WEST HILL,U.S. Senate,,DEM,Maria Cantwell,268
 King,WINDSOR,U.S. Senate,,DEM,Maria Cantwell,196
-King,,U.S. Senate,,DEM,Maria Cantwell,
 King,ALDARRA,U.S. Senate,,DEM,Maria Cantwell,308
 King,ALPINE,U.S. Senate,,DEM,Maria Cantwell,176
 King,ARTHUR,U.S. Senate,,DEM,Maria Cantwell,229
@@ -1273,7 +1272,6 @@ King,SNQ 05-3511,U.S. Senate,,DEM,Maria Cantwell,253
 King,SNQ 05-3512,U.S. Senate,,DEM,Maria Cantwell,226
 King,SNQ 05-3513,U.S. Senate,,DEM,Maria Cantwell,88
 King,SNQ 05-3514,U.S. Senate,,DEM,Maria Cantwell,192
-King,,U.S. Senate,,DEM,Maria Cantwell,
 King,ARBOR LAKE,U.S. Senate,,DEM,Maria Cantwell,127
 King,BERNICE,U.S. Senate,,DEM,Maria Cantwell,143
 King,BEVERLY,U.S. Senate,,DEM,Maria Cantwell,146
@@ -1402,7 +1400,6 @@ King,TUK 11-2955,U.S. Senate,,DEM,Maria Cantwell,174
 King,TUK 11-2956,U.S. Senate,,DEM,Maria Cantwell,90
 King,TUK 11-3233,U.S. Senate,,DEM,Maria Cantwell,124
 King,TUK 11-3393,U.S. Senate,,DEM,Maria Cantwell,63
-King,,U.S. Senate,,DEM,Maria Cantwell,
 King,ANGELO,U.S. Senate,,DEM,Maria Cantwell,126
 King,AVALON,U.S. Senate,,DEM,Maria Cantwell,111
 King,BRITTANY,U.S. Senate,,DEM,Maria Cantwell,112
@@ -1540,7 +1537,6 @@ King,PAC 30-0885,U.S. Senate,,DEM,Maria Cantwell,122
 King,PAC 30-0886,U.S. Senate,,DEM,Maria Cantwell,185
 King,PAC 30-0887,U.S. Senate,,DEM,Maria Cantwell,219
 King,PAC 30-2856,U.S. Senate,,DEM,Maria Cantwell,128
-King,,U.S. Senate,,DEM,Maria Cantwell,
 King,BIRCH,U.S. Senate,,DEM,Maria Cantwell,82
 King,BOISE,U.S. Senate,,DEM,Maria Cantwell,168
 King,BRINN,U.S. Senate,,DEM,Maria Cantwell,151
@@ -1605,7 +1601,6 @@ King,AUB 31-0070,U.S. Senate,,DEM,Maria Cantwell,162
 King,AUB 31-0081,U.S. Senate,,DEM,Maria Cantwell,145
 King,AUB 31-2702,U.S. Senate,,DEM,Maria Cantwell,110
 King,AUB 31-3476,U.S. Senate,,DEM,Maria Cantwell,74
-King,,U.S. Senate,,DEM,Maria Cantwell,
 King,ALTA VISTA,U.S. Senate,,DEM,Maria Cantwell,248
 King,BUCKNER,U.S. Senate,,DEM,Maria Cantwell,160
 King,CEDAR SPRINGS,U.S. Senate,,DEM,Maria Cantwell,198
@@ -2356,7 +2351,6 @@ King,SEA 36-3319,U.S. Senate,,DEM,Maria Cantwell,184
 King,SEA 36-3341,U.S. Senate,,DEM,Maria Cantwell,235
 King,SEA 36-3345,U.S. Senate,,DEM,Maria Cantwell,244
 King,SEA 36-3496,U.S. Senate,,DEM,Maria Cantwell,221
-King,,U.S. Senate,,DEM,Maria Cantwell,
 King,ANGEL CITY,U.S. Senate,,DEM,Maria Cantwell,273
 King,BETTY,U.S. Senate,,DEM,Maria Cantwell,223
 King,BROKEN HILL,U.S. Senate,,DEM,Maria Cantwell,151
@@ -6712,9 +6706,9 @@ Asotin,Clarkston Hts 6,U.S. Senate,,REP,Mike McGavick,252
 Asotin,Clarkston Hts 7,U.S. Senate,,REP,Mike McGavick,184
 Asotin,S Clarkston 1,U.S. Senate,,REP,Mike McGavick,126
 Asotin,S Clarkston 2,U.S. Senate,,REP,Mike McGavick,140
-Asotin,W Clarkston 1,U.S. Senate,,REP,Mike McGavick,113
-Asotin,W Clarkston 1,U.S. Senate,,REP,Mike McGavick,105
-Asotin,W Clarkston 1,U.S. Senate,,REP,Mike McGavick,163
+Asotin,W Clarkston 1 501,U.S. Senate,,REP,Mike McGavick,113
+Asotin,W Clarkston 1 502,U.S. Senate,,REP,Mike McGavick,105
+Asotin,W Clarkston 1 503,U.S. Senate,,REP,Mike McGavick,163
 Benton,Richland 105,U.S. Senate,,REP,Mike McGavick,75
 Benton,Richland 110,U.S. Senate,,REP,Mike McGavick,111
 Benton,Richland 115,U.S. Senate,,REP,Mike McGavick,104
@@ -7760,7 +7754,6 @@ King,SIMONDS,U.S. Senate,,REP,Mike McGavick,2
 King,WESBO,U.S. Senate,,REP,Mike McGavick,16
 King,WEST HILL,U.S. Senate,,REP,Mike McGavick,135
 King,WINDSOR,U.S. Senate,,REP,Mike McGavick,81
-King,,U.S. Senate,,REP,Mike McGavick,
 King,ALDARRA,U.S. Senate,,REP,Mike McGavick,310
 King,ALPINE,U.S. Senate,,REP,Mike McGavick,155
 King,ARTHUR,U.S. Senate,,REP,Mike McGavick,255
@@ -7932,7 +7925,6 @@ King,SNQ 05-3511,U.S. Senate,,REP,Mike McGavick,295
 King,SNQ 05-3512,U.S. Senate,,REP,Mike McGavick,188
 King,SNQ 05-3513,U.S. Senate,,REP,Mike McGavick,84
 King,SNQ 05-3514,U.S. Senate,,REP,Mike McGavick,160
-King,,U.S. Senate,,REP,Mike McGavick,
 King,ARBOR LAKE,U.S. Senate,,REP,Mike McGavick,57
 King,BERNICE,U.S. Senate,,REP,Mike McGavick,50
 King,BEVERLY,U.S. Senate,,REP,Mike McGavick,54
@@ -8061,7 +8053,6 @@ King,TUK 11-2955,U.S. Senate,,REP,Mike McGavick,81
 King,TUK 11-2956,U.S. Senate,,REP,Mike McGavick,44
 King,TUK 11-3233,U.S. Senate,,REP,Mike McGavick,49
 King,TUK 11-3393,U.S. Senate,,REP,Mike McGavick,25
-King,,U.S. Senate,,REP,Mike McGavick,
 King,ANGELO,U.S. Senate,,REP,Mike McGavick,103
 King,AVALON,U.S. Senate,,REP,Mike McGavick,68
 King,BRITTANY,U.S. Senate,,REP,Mike McGavick,119
@@ -8199,7 +8190,6 @@ King,PAC 30-0885,U.S. Senate,,REP,Mike McGavick,127
 King,PAC 30-0886,U.S. Senate,,REP,Mike McGavick,130
 King,PAC 30-0887,U.S. Senate,,REP,Mike McGavick,137
 King,PAC 30-2856,U.S. Senate,,REP,Mike McGavick,62
-King,,U.S. Senate,,REP,Mike McGavick,
 King,BIRCH,U.S. Senate,,REP,Mike McGavick,76
 King,BOISE,U.S. Senate,,REP,Mike McGavick,141
 King,BRINN,U.S. Senate,,REP,Mike McGavick,235
@@ -8264,7 +8254,6 @@ King,AUB 31-0070,U.S. Senate,,REP,Mike McGavick,111
 King,AUB 31-0081,U.S. Senate,,REP,Mike McGavick,96
 King,AUB 31-2702,U.S. Senate,,REP,Mike McGavick,47
 King,AUB 31-3476,U.S. Senate,,REP,Mike McGavick,34
-King,,U.S. Senate,,REP,Mike McGavick,
 King,ALTA VISTA,U.S. Senate,,REP,Mike McGavick,176
 King,BUCKNER,U.S. Senate,,REP,Mike McGavick,86
 King,CEDAR SPRINGS,U.S. Senate,,REP,Mike McGavick,131
@@ -9015,7 +9004,6 @@ King,SEA 36-3319,U.S. Senate,,REP,Mike McGavick,55
 King,SEA 36-3341,U.S. Senate,,REP,Mike McGavick,53
 King,SEA 36-3345,U.S. Senate,,REP,Mike McGavick,58
 King,SEA 36-3496,U.S. Senate,,REP,Mike McGavick,74
-King,,U.S. Senate,,REP,Mike McGavick,
 King,ANGEL CITY,U.S. Senate,,REP,Mike McGavick,87
 King,BETTY,U.S. Senate,,REP,Mike McGavick,42
 King,BROKEN HILL,U.S. Senate,,REP,Mike McGavick,35
@@ -13371,9 +13359,9 @@ Asotin,Clarkston Hts 6,U.S. Senate,,LBT,Bruce Guthrie,5
 Asotin,Clarkston Hts 7,U.S. Senate,,LBT,Bruce Guthrie,4
 Asotin,S Clarkston 1,U.S. Senate,,LBT,Bruce Guthrie,2
 Asotin,S Clarkston 2,U.S. Senate,,LBT,Bruce Guthrie,6
-Asotin,W Clarkston 1,U.S. Senate,,LBT,Bruce Guthrie,3
-Asotin,W Clarkston 1,U.S. Senate,,LBT,Bruce Guthrie,4
-Asotin,W Clarkston 1,U.S. Senate,,LBT,Bruce Guthrie,2
+Asotin,W Clarkston 1 501,U.S. Senate,,LBT,Bruce Guthrie,3
+Asotin,W Clarkston 1 502,U.S. Senate,,LBT,Bruce Guthrie,4
+Asotin,W Clarkston 1 503,U.S. Senate,,LBT,Bruce Guthrie,2
 Benton,Richland 105,U.S. Senate,,LBT,Bruce Guthrie,2
 Benton,Richland 110,U.S. Senate,,LBT,Bruce Guthrie,2
 Benton,Richland 115,U.S. Senate,,LBT,Bruce Guthrie,7
@@ -14419,7 +14407,6 @@ King,SIMONDS,U.S. Senate,,LBT,Bruce Guthrie,0
 King,WESBO,U.S. Senate,,LBT,Bruce Guthrie,2
 King,WEST HILL,U.S. Senate,,LBT,Bruce Guthrie,8
 King,WINDSOR,U.S. Senate,,LBT,Bruce Guthrie,10
-King,,U.S. Senate,,LBT,Bruce Guthrie,
 King,ALDARRA,U.S. Senate,,LBT,Bruce Guthrie,12
 King,ALPINE,U.S. Senate,,LBT,Bruce Guthrie,5
 King,ARTHUR,U.S. Senate,,LBT,Bruce Guthrie,3
@@ -14591,7 +14578,6 @@ King,SNQ 05-3511,U.S. Senate,,LBT,Bruce Guthrie,7
 King,SNQ 05-3512,U.S. Senate,,LBT,Bruce Guthrie,4
 King,SNQ 05-3513,U.S. Senate,,LBT,Bruce Guthrie,3
 King,SNQ 05-3514,U.S. Senate,,LBT,Bruce Guthrie,6
-King,,U.S. Senate,,LBT,Bruce Guthrie,
 King,ARBOR LAKE,U.S. Senate,,LBT,Bruce Guthrie,3
 King,BERNICE,U.S. Senate,,LBT,Bruce Guthrie,7
 King,BEVERLY,U.S. Senate,,LBT,Bruce Guthrie,2
@@ -14720,7 +14706,6 @@ King,TUK 11-2955,U.S. Senate,,LBT,Bruce Guthrie,4
 King,TUK 11-2956,U.S. Senate,,LBT,Bruce Guthrie,0
 King,TUK 11-3233,U.S. Senate,,LBT,Bruce Guthrie,2
 King,TUK 11-3393,U.S. Senate,,LBT,Bruce Guthrie,1
-King,,U.S. Senate,,LBT,Bruce Guthrie,
 King,ANGELO,U.S. Senate,,LBT,Bruce Guthrie,3
 King,AVALON,U.S. Senate,,LBT,Bruce Guthrie,3
 King,BRITTANY,U.S. Senate,,LBT,Bruce Guthrie,0
@@ -14858,7 +14843,6 @@ King,PAC 30-0885,U.S. Senate,,LBT,Bruce Guthrie,7
 King,PAC 30-0886,U.S. Senate,,LBT,Bruce Guthrie,5
 King,PAC 30-0887,U.S. Senate,,LBT,Bruce Guthrie,5
 King,PAC 30-2856,U.S. Senate,,LBT,Bruce Guthrie,6
-King,,U.S. Senate,,LBT,Bruce Guthrie,
 King,BIRCH,U.S. Senate,,LBT,Bruce Guthrie,3
 King,BOISE,U.S. Senate,,LBT,Bruce Guthrie,7
 King,BRINN,U.S. Senate,,LBT,Bruce Guthrie,7
@@ -14923,7 +14907,6 @@ King,AUB 31-0070,U.S. Senate,,LBT,Bruce Guthrie,4
 King,AUB 31-0081,U.S. Senate,,LBT,Bruce Guthrie,1
 King,AUB 31-2702,U.S. Senate,,LBT,Bruce Guthrie,2
 King,AUB 31-3476,U.S. Senate,,LBT,Bruce Guthrie,0
-King,,U.S. Senate,,LBT,Bruce Guthrie,
 King,ALTA VISTA,U.S. Senate,,LBT,Bruce Guthrie,8
 King,BUCKNER,U.S. Senate,,LBT,Bruce Guthrie,3
 King,CEDAR SPRINGS,U.S. Senate,,LBT,Bruce Guthrie,6
@@ -15674,7 +15657,6 @@ King,SEA 36-3319,U.S. Senate,,LBT,Bruce Guthrie,2
 King,SEA 36-3341,U.S. Senate,,LBT,Bruce Guthrie,6
 King,SEA 36-3345,U.S. Senate,,LBT,Bruce Guthrie,3
 King,SEA 36-3496,U.S. Senate,,LBT,Bruce Guthrie,5
-King,,U.S. Senate,,LBT,Bruce Guthrie,
 King,ANGEL CITY,U.S. Senate,,LBT,Bruce Guthrie,1
 King,BETTY,U.S. Senate,,LBT,Bruce Guthrie,6
 King,BROKEN HILL,U.S. Senate,,LBT,Bruce Guthrie,1
@@ -20030,9 +20012,9 @@ Asotin,Clarkston Hts 6,U.S. Senate,,IND,Robin Adair,15
 Asotin,Clarkston Hts 7,U.S. Senate,,IND,Robin Adair,1
 Asotin,S Clarkston 1,U.S. Senate,,IND,Robin Adair,6
 Asotin,S Clarkston 2,U.S. Senate,,IND,Robin Adair,5
-Asotin,W Clarkston 1,U.S. Senate,,IND,Robin Adair,5
-Asotin,W Clarkston 1,U.S. Senate,,IND,Robin Adair,10
-Asotin,W Clarkston 1,U.S. Senate,,IND,Robin Adair,3
+Asotin,W Clarkston 1 501,U.S. Senate,,IND,Robin Adair,5
+Asotin,W Clarkston 1 502,U.S. Senate,,IND,Robin Adair,10
+Asotin,W Clarkston 1 503,U.S. Senate,,IND,Robin Adair,3
 Benton,Richland 105,U.S. Senate,,IND,Robin Adair,3
 Benton,Richland 110,U.S. Senate,,IND,Robin Adair,1
 Benton,Richland 115,U.S. Senate,,IND,Robin Adair,0
@@ -21078,7 +21060,6 @@ King,SIMONDS,U.S. Senate,,IND,Robin Adair,0
 King,WESBO,U.S. Senate,,IND,Robin Adair,0
 King,WEST HILL,U.S. Senate,,IND,Robin Adair,1
 King,WINDSOR,U.S. Senate,,IND,Robin Adair,1
-King,,U.S. Senate,,IND,Robin Adair,
 King,ALDARRA,U.S. Senate,,IND,Robin Adair,1
 King,ALPINE,U.S. Senate,,IND,Robin Adair,0
 King,ARTHUR,U.S. Senate,,IND,Robin Adair,2
@@ -21250,7 +21231,6 @@ King,SNQ 05-3511,U.S. Senate,,IND,Robin Adair,2
 King,SNQ 05-3512,U.S. Senate,,IND,Robin Adair,1
 King,SNQ 05-3513,U.S. Senate,,IND,Robin Adair,0
 King,SNQ 05-3514,U.S. Senate,,IND,Robin Adair,1
-King,,U.S. Senate,,IND,Robin Adair,
 King,ARBOR LAKE,U.S. Senate,,IND,Robin Adair,1
 King,BERNICE,U.S. Senate,,IND,Robin Adair,0
 King,BEVERLY,U.S. Senate,,IND,Robin Adair,1
@@ -21379,7 +21359,6 @@ King,TUK 11-2955,U.S. Senate,,IND,Robin Adair,1
 King,TUK 11-2956,U.S. Senate,,IND,Robin Adair,3
 King,TUK 11-3233,U.S. Senate,,IND,Robin Adair,2
 King,TUK 11-3393,U.S. Senate,,IND,Robin Adair,1
-King,,U.S. Senate,,IND,Robin Adair,
 King,ANGELO,U.S. Senate,,IND,Robin Adair,1
 King,AVALON,U.S. Senate,,IND,Robin Adair,4
 King,BRITTANY,U.S. Senate,,IND,Robin Adair,1
@@ -21517,7 +21496,6 @@ King,PAC 30-0885,U.S. Senate,,IND,Robin Adair,1
 King,PAC 30-0886,U.S. Senate,,IND,Robin Adair,3
 King,PAC 30-0887,U.S. Senate,,IND,Robin Adair,5
 King,PAC 30-2856,U.S. Senate,,IND,Robin Adair,0
-King,,U.S. Senate,,IND,Robin Adair,
 King,BIRCH,U.S. Senate,,IND,Robin Adair,1
 King,BOISE,U.S. Senate,,IND,Robin Adair,2
 King,BRINN,U.S. Senate,,IND,Robin Adair,5
@@ -21582,7 +21560,6 @@ King,AUB 31-0070,U.S. Senate,,IND,Robin Adair,3
 King,AUB 31-0081,U.S. Senate,,IND,Robin Adair,2
 King,AUB 31-2702,U.S. Senate,,IND,Robin Adair,1
 King,AUB 31-3476,U.S. Senate,,IND,Robin Adair,1
-King,,U.S. Senate,,IND,Robin Adair,
 King,ALTA VISTA,U.S. Senate,,IND,Robin Adair,0
 King,BUCKNER,U.S. Senate,,IND,Robin Adair,1
 King,CEDAR SPRINGS,U.S. Senate,,IND,Robin Adair,3
@@ -22333,7 +22310,6 @@ King,SEA 36-3319,U.S. Senate,,IND,Robin Adair,1
 King,SEA 36-3341,U.S. Senate,,IND,Robin Adair,2
 King,SEA 36-3345,U.S. Senate,,IND,Robin Adair,2
 King,SEA 36-3496,U.S. Senate,,IND,Robin Adair,0
-King,,U.S. Senate,,IND,Robin Adair,
 King,ANGEL CITY,U.S. Senate,,IND,Robin Adair,3
 King,BETTY,U.S. Senate,,IND,Robin Adair,0
 King,BROKEN HILL,U.S. Senate,,IND,Robin Adair,0
@@ -26689,9 +26665,9 @@ Asotin,Clarkston Hts 6,U.S. Senate,,GRN,Aaron Dixon,0
 Asotin,Clarkston Hts 7,U.S. Senate,,GRN,Aaron Dixon,0
 Asotin,S Clarkston 1,U.S. Senate,,GRN,Aaron Dixon,2
 Asotin,S Clarkston 2,U.S. Senate,,GRN,Aaron Dixon,3
-Asotin,W Clarkston 1,U.S. Senate,,GRN,Aaron Dixon,0
-Asotin,W Clarkston 1,U.S. Senate,,GRN,Aaron Dixon,3
-Asotin,W Clarkston 1,U.S. Senate,,GRN,Aaron Dixon,3
+Asotin,W Clarkston 1 501,U.S. Senate,,GRN,Aaron Dixon,0
+Asotin,W Clarkston 1 502,U.S. Senate,,GRN,Aaron Dixon,3
+Asotin,W Clarkston 1 503,U.S. Senate,,GRN,Aaron Dixon,3
 Benton,Richland 105,U.S. Senate,,GRN,Aaron Dixon,0
 Benton,Richland 110,U.S. Senate,,GRN,Aaron Dixon,1
 Benton,Richland 115,U.S. Senate,,GRN,Aaron Dixon,1
@@ -27737,7 +27713,6 @@ King,SIMONDS,U.S. Senate,,GRN,Aaron Dixon,0
 King,WESBO,U.S. Senate,,GRN,Aaron Dixon,0
 King,WEST HILL,U.S. Senate,,GRN,Aaron Dixon,6
 King,WINDSOR,U.S. Senate,,GRN,Aaron Dixon,1
-King,,U.S. Senate,,GRN,Aaron Dixon,
 King,ALDARRA,U.S. Senate,,GRN,Aaron Dixon,0
 King,ALPINE,U.S. Senate,,GRN,Aaron Dixon,4
 King,ARTHUR,U.S. Senate,,GRN,Aaron Dixon,6
@@ -27909,7 +27884,6 @@ King,SNQ 05-3511,U.S. Senate,,GRN,Aaron Dixon,1
 King,SNQ 05-3512,U.S. Senate,,GRN,Aaron Dixon,0
 King,SNQ 05-3513,U.S. Senate,,GRN,Aaron Dixon,1
 King,SNQ 05-3514,U.S. Senate,,GRN,Aaron Dixon,2
-King,,U.S. Senate,,GRN,Aaron Dixon,
 King,ARBOR LAKE,U.S. Senate,,GRN,Aaron Dixon,4
 King,BERNICE,U.S. Senate,,GRN,Aaron Dixon,5
 King,BEVERLY,U.S. Senate,,GRN,Aaron Dixon,1
@@ -28038,7 +28012,6 @@ King,TUK 11-2955,U.S. Senate,,GRN,Aaron Dixon,3
 King,TUK 11-2956,U.S. Senate,,GRN,Aaron Dixon,3
 King,TUK 11-3233,U.S. Senate,,GRN,Aaron Dixon,5
 King,TUK 11-3393,U.S. Senate,,GRN,Aaron Dixon,2
-King,,U.S. Senate,,GRN,Aaron Dixon,
 King,ANGELO,U.S. Senate,,GRN,Aaron Dixon,1
 King,AVALON,U.S. Senate,,GRN,Aaron Dixon,1
 King,BRITTANY,U.S. Senate,,GRN,Aaron Dixon,1
@@ -28176,7 +28149,6 @@ King,PAC 30-0885,U.S. Senate,,GRN,Aaron Dixon,3
 King,PAC 30-0886,U.S. Senate,,GRN,Aaron Dixon,0
 King,PAC 30-0887,U.S. Senate,,GRN,Aaron Dixon,1
 King,PAC 30-2856,U.S. Senate,,GRN,Aaron Dixon,0
-King,,U.S. Senate,,GRN,Aaron Dixon,
 King,BIRCH,U.S. Senate,,GRN,Aaron Dixon,1
 King,BOISE,U.S. Senate,,GRN,Aaron Dixon,3
 King,BRINN,U.S. Senate,,GRN,Aaron Dixon,4
@@ -28241,7 +28213,6 @@ King,AUB 31-0070,U.S. Senate,,GRN,Aaron Dixon,1
 King,AUB 31-0081,U.S. Senate,,GRN,Aaron Dixon,4
 King,AUB 31-2702,U.S. Senate,,GRN,Aaron Dixon,0
 King,AUB 31-3476,U.S. Senate,,GRN,Aaron Dixon,3
-King,,U.S. Senate,,GRN,Aaron Dixon,
 King,ALTA VISTA,U.S. Senate,,GRN,Aaron Dixon,6
 King,BUCKNER,U.S. Senate,,GRN,Aaron Dixon,5
 King,CEDAR SPRINGS,U.S. Senate,,GRN,Aaron Dixon,2
@@ -28992,7 +28963,6 @@ King,SEA 36-3319,U.S. Senate,,GRN,Aaron Dixon,2
 King,SEA 36-3341,U.S. Senate,,GRN,Aaron Dixon,13
 King,SEA 36-3345,U.S. Senate,,GRN,Aaron Dixon,9
 King,SEA 36-3496,U.S. Senate,,GRN,Aaron Dixon,1
-King,,U.S. Senate,,GRN,Aaron Dixon,
 King,ANGEL CITY,U.S. Senate,,GRN,Aaron Dixon,11
 King,BETTY,U.S. Senate,,GRN,Aaron Dixon,9
 King,BROKEN HILL,U.S. Senate,,GRN,Aaron Dixon,2
@@ -38822,9 +38792,9 @@ Asotin,Clarkston Hts 6,U.S. House,5,DEM,Peter Goldmark,265
 Asotin,Clarkston Hts 7,U.S. House,5,DEM,Peter Goldmark,122
 Asotin,S Clarkston 1,U.S. House,5,DEM,Peter Goldmark,133
 Asotin,S Clarkston 2,U.S. House,5,DEM,Peter Goldmark,169
-Asotin,W Clarkston 1,U.S. House,5,DEM,Peter Goldmark,159
-Asotin,W Clarkston 1,U.S. House,5,DEM,Peter Goldmark,132
-Asotin,W Clarkston 1,U.S. House,5,DEM,Peter Goldmark,142
+Asotin,W Clarkston 1 501,U.S. House,5,DEM,Peter Goldmark,159
+Asotin,W Clarkston 1 502,U.S. House,5,DEM,Peter Goldmark,132
+Asotin,W Clarkston 1 503,U.S. House,5,DEM,Peter Goldmark,142
 Asotin,ASOTIN COUNTY,U.S. House,5,DEM,Peter Goldmark,3181
 Columbia,ALTO,U.S. House,5,DEM,Peter Goldmark,12
 Columbia,ALTO 24,U.S. House,5,DEM,Peter Goldmark,4
@@ -39742,9 +39712,9 @@ Asotin,Clarkston Hts 6,U.S. House,5,REP,Cathy McMorris,270
 Asotin,Clarkston Hts 7,U.S. House,5,REP,Cathy McMorris,215
 Asotin,S Clarkston 1,U.S. House,5,REP,Cathy McMorris,151
 Asotin,S Clarkston 2,U.S. House,5,REP,Cathy McMorris,160
-Asotin,W Clarkston 1,U.S. House,5,REP,Cathy McMorris,139
-Asotin,W Clarkston 1,U.S. House,5,REP,Cathy McMorris,137
-Asotin,W Clarkston 1,U.S. House,5,REP,Cathy McMorris,182
+Asotin,W Clarkston 1 501,U.S. House,5,REP,Cathy McMorris,139
+Asotin,W Clarkston 1 502,U.S. House,5,REP,Cathy McMorris,137
+Asotin,W Clarkston 1 503,U.S. House,5,REP,Cathy McMorris,182
 Asotin,ASOTIN COUNTY,U.S. House,5,REP,Cathy McMorris,4089
 Columbia,ALTO,U.S. House,5,REP,Cathy McMorris,49
 Columbia,ALTO 24,U.S. House,5,REP,Cathy McMorris,2
@@ -52583,9 +52553,9 @@ Asotin,Clarkston Hts 6,State House,D09-1,Dem,Caitlin Ross,236
 Asotin,Clarkston Hts 7,State House,D09-1,Dem,Caitlin Ross,126
 Asotin,S Clarkston 1,State House,D09-1,Dem,Caitlin Ross,134
 Asotin,S Clarkston 2,State House,D09-1,Dem,Caitlin Ross,153
-Asotin,W Clarkston 1,State House,D09-1,Dem,Caitlin Ross,168
-Asotin,W Clarkston 1,State House,D09-1,Dem,Caitlin Ross,133
-Asotin,W Clarkston 1,State House,D09-1,Dem,Caitlin Ross,134
+Asotin,W Clarkston 1 501,State House,D09-1,Dem,Caitlin Ross,168
+Asotin,W Clarkston 1 502,State House,D09-1,Dem,Caitlin Ross,133
+Asotin,W Clarkston 1 503,State House,D09-1,Dem,Caitlin Ross,134
 Asotin,ASOTIN COUNTY,State House,D09-1,Dem,Caitlin Ross,3221
 Franklin,Riverview 48,State House,D09-1,Dem,Caitlin Ross,28
 Franklin,Riverview 49,State House,D09-1,Dem,Caitlin Ross,4
@@ -52771,9 +52741,9 @@ Asotin,Clarkston Hts 6,State House,D09-1,Rep,Steve Hailey,272
 Asotin,Clarkston Hts 7,State House,D09-1,Rep,Steve Hailey,196
 Asotin,S Clarkston 1,State House,D09-1,Rep,Steve Hailey,139
 Asotin,S Clarkston 2,State House,D09-1,Rep,Steve Hailey,173
-Asotin,W Clarkston 1,State House,D09-1,Rep,Steve Hailey,120
-Asotin,W Clarkston 1,State House,D09-1,Rep,Steve Hailey,127
-Asotin,W Clarkston 1,State House,D09-1,Rep,Steve Hailey,173
+Asotin,W Clarkston 1 501,State House,D09-1,Rep,Steve Hailey,120
+Asotin,W Clarkston 1 502,State House,D09-1,Rep,Steve Hailey,127
+Asotin,W Clarkston 1 503,State House,D09-1,Rep,Steve Hailey,173
 Asotin,ASOTIN COUNTY,State House,D09-1,Rep,Steve Hailey,3815
 Franklin,Riverview 48,State House,D09-1,Rep,Steve Hailey,198
 Franklin,Riverview 49,State House,D09-1,Rep,Steve Hailey,42
@@ -52959,9 +52929,9 @@ Asotin,Clarkston Hts 6,State House,D09-2,Rep,David Buri,414
 Asotin,Clarkston Hts 7,State House,D09-2,Rep,David Buri,259
 Asotin,S Clarkston 1,State House,D09-2,Rep,David Buri,211
 Asotin,S Clarkston 2,State House,D09-2,Rep,David Buri,261
-Asotin,W Clarkston 1,State House,D09-2,Rep,David Buri,217
-Asotin,W Clarkston 1,State House,D09-2,Rep,David Buri,201
-Asotin,W Clarkston 1,State House,D09-2,Rep,David Buri,228
+Asotin,W Clarkston 1 501,State House,D09-2,Rep,David Buri,217
+Asotin,W Clarkston 1 502,State House,D09-2,Rep,David Buri,201
+Asotin,W Clarkston 1 503,State House,D09-2,Rep,David Buri,228
 Asotin,ASOTIN COUNTY,State House,D09-2,Rep,David Buri,5492
 Franklin,Riverview 48,State House,D09-2,Rep,David Buri,168
 Franklin,Riverview 49,State House,D09-2,Rep,David Buri,33
@@ -53147,9 +53117,9 @@ Asotin,Clarkston Hts 6,State House,D09-2,NP,write-ins,6
 Asotin,Clarkston Hts 7,State House,D09-2,NP,write-ins,4
 Asotin,S Clarkston 1,State House,D09-2,NP,write-ins,4
 Asotin,S Clarkston 2,State House,D09-2,NP,write-ins,4
-Asotin,W Clarkston 1,State House,D09-2,NP,write-ins,7
-Asotin,W Clarkston 1,State House,D09-2,NP,write-ins,5
-Asotin,W Clarkston 1,State House,D09-2,NP,write-ins,5
+Asotin,W Clarkston 1 501,State House,D09-2,NP,write-ins,7
+Asotin,W Clarkston 1 502,State House,D09-2,NP,write-ins,5
+Asotin,W Clarkston 1 503,State House,D09-2,NP,write-ins,5
 Asotin,ASOTIN COUNTY,State House,D09-2,NP,write-ins,137
 Franklin,Riverview 48,State House,D09-2,NP,write-ins,3
 Franklin,Riverview 49,State House,D09-2,NP,write-ins,0
@@ -54387,51 +54357,51 @@ Chelan,183,State House,D12-1,Rep,Cary Condotta,187
 Chelan,182,State House,D12-1,Rep,Cary Condotta,275
 Chelan,190,State House,D12-1,Rep,Cary Condotta,34
 Chelan,CHELAN COUNTY,State House,D12-1,Rep,Cary Condotta,16584
-Douglas,Lee School,State House,D12-1,Rep,Cary Condotta,368
-Douglas,East Wenatchee City,State House,D12-1,Rep,Cary Condotta,358
-Douglas,East Wenatchee City,State House,D12-1,Rep,Cary Condotta,120
-Douglas,East Wenatchee City,State House,D12-1,Rep,Cary Condotta,295
-Douglas,East Wenatchee City,State House,D12-1,Rep,Cary Condotta,95
-Douglas,East Wenatchee City,State House,D12-1,Rep,Cary Condotta,236
-Douglas,East Wenatchee City,State House,D12-1,Rep,Cary Condotta,172
-Douglas,East Wenatchee City,State House,D12-1,Rep,Cary Condotta,122
-Douglas,East Wenatchee City,State House,D12-1,Rep,Cary Condotta,175
-Douglas,East Wenatchee City,State House,D12-1,Rep,Cary Condotta,148
-Douglas,East Wenatchee City,State House,D12-1,Rep,Cary Condotta,372
-Douglas,East Wenatchee City,State House,D12-1,Rep,Cary Condotta,203
-Douglas,Grant School,State House,D12-1,Rep,Cary Condotta,253
-Douglas,East Wenatchee City,State House,D12-1,Rep,Cary Condotta,329
-Douglas,Grant School,State House,D12-1,Rep,Cary Condotta,288
+Douglas,Lee School 401,State House,D12-1,Rep,Cary Condotta,368
+Douglas,East Wenatchee City 102,State House,D12-1,Rep,Cary Condotta,358
+Douglas,East Wenatchee City 103,State House,D12-1,Rep,Cary Condotta,120
+Douglas,East Wenatchee City 104,State House,D12-1,Rep,Cary Condotta,295
+Douglas,East Wenatchee City 105,State House,D12-1,Rep,Cary Condotta,95
+Douglas,East Wenatchee City 106,State House,D12-1,Rep,Cary Condotta,236
+Douglas,East Wenatchee City 107,State House,D12-1,Rep,Cary Condotta,172
+Douglas,East Wenatchee City 108,State House,D12-1,Rep,Cary Condotta,122
+Douglas,East Wenatchee City 109,State House,D12-1,Rep,Cary Condotta,175
+Douglas,East Wenatchee City 111,State House,D12-1,Rep,Cary Condotta,148
+Douglas,East Wenatchee City 112,State House,D12-1,Rep,Cary Condotta,372
+Douglas,East Wenatchee City 201,State House,D12-1,Rep,Cary Condotta,203
+Douglas,Grant School 502,State House,D12-1,Rep,Cary Condotta,253
+Douglas,East Wenatchee City 203,State House,D12-1,Rep,Cary Condotta,329
+Douglas,Grant School 504,State House,D12-1,Rep,Cary Condotta,288
 Douglas,Waterville City Hall,State House,D12-1,Rep,Cary Condotta,352
-Douglas,VBM,State House,D12-1,Rep,Cary Condotta,97
-Douglas,VBM,State House,D12-1,Rep,Cary Condotta,46
-Douglas,VBM,State House,D12-1,Rep,Cary Condotta,24
+Douglas,VBM 506,State House,D12-1,Rep,Cary Condotta,97
+Douglas,VBM 507,State House,D12-1,Rep,Cary Condotta,46
+Douglas,VBM 508,State House,D12-1,Rep,Cary Condotta,24
 Douglas,Rock Island School,State House,D12-1,Rep,Cary Condotta,246
 Douglas,Rock Island City,State House,D12-1,Rep,Cary Condotta,86
-Douglas,VBM,State House,D12-1,Rep,Cary Condotta,52
-Douglas,VBM,State House,D12-1,Rep,Cary Condotta,30
-Douglas,VBM,State House,D12-1,Rep,Cary Condotta,41
-Douglas,VBM,State House,D12-1,Rep,Cary Condotta,9
-Douglas,East Wenatchee City,State House,D12-1,Rep,Cary Condotta,98
-Douglas,East Wenatchee City,State House,D12-1,Rep,Cary Condotta,167
-Douglas,Kenroy School,State House,D12-1,Rep,Cary Condotta,239
-Douglas,Lee School,State House,D12-1,Rep,Cary Condotta,672
-Douglas,East Wenatchee City,State House,D12-1,Rep,Cary Condotta,540
+Douglas,VBM 511,State House,D12-1,Rep,Cary Condotta,52
+Douglas,VBM 512,State House,D12-1,Rep,Cary Condotta,30
+Douglas,VBM 513,State House,D12-1,Rep,Cary Condotta,41
+Douglas,VBM 514,State House,D12-1,Rep,Cary Condotta,9
+Douglas,East Wenatchee City 215,State House,D12-1,Rep,Cary Condotta,98
+Douglas,East Wenatchee City 216,State House,D12-1,Rep,Cary Condotta,167
+Douglas,Kenroy School 518,State House,D12-1,Rep,Cary Condotta,239
+Douglas,Lee School 601,State House,D12-1,Rep,Cary Condotta,672
+Douglas,East Wenatchee City 302,State House,D12-1,Rep,Cary Condotta,540
 Douglas,Bridgeport City,State House,D12-1,Rep,Cary Condotta,183
-Douglas,VBM,State House,D12-1,Rep,Cary Condotta,49
-Douglas,VBM,State House,D12-1,Rep,Cary Condotta,141
-Douglas,VBM,State House,D12-1,Rep,Cary Condotta,12
-Douglas,VBM,State House,D12-1,Rep,Cary Condotta,33
-Douglas,VBM,State House,D12-1,Rep,Cary Condotta,21
+Douglas,VBM 604,State House,D12-1,Rep,Cary Condotta,49
+Douglas,VBM 605,State House,D12-1,Rep,Cary Condotta,141
+Douglas,VBM 606,State House,D12-1,Rep,Cary Condotta,12
+Douglas,VBM 607,State House,D12-1,Rep,Cary Condotta,33
+Douglas,VBM 608,State House,D12-1,Rep,Cary Condotta,21
 Douglas,Mansfield Hall,State House,D12-1,Rep,Cary Condotta,64
 Douglas,Mansfield City,State House,D12-1,Rep,Cary Condotta,122
 Douglas,Orondo,State House,D12-1,Rep,Cary Condotta,242
-Douglas,VBM,State House,D12-1,Rep,Cary Condotta,24
-Douglas,VBM,State House,D12-1,Rep,Cary Condotta,29
+Douglas,VBM 612,State House,D12-1,Rep,Cary Condotta,24
+Douglas,VBM 613,State House,D12-1,Rep,Cary Condotta,29
 Douglas,Coulee Dam Hall,State House,D12-1,Rep,Cary Condotta,50
-Douglas,Lee School,State House,D12-1,Rep,Cary Condotta,393
-Douglas,Kenroy School,State House,D12-1,Rep,Cary Condotta,178
-Douglas,Grant School,State House,D12-1,Rep,Cary Condotta,407
+Douglas,Lee School 616,State House,D12-1,Rep,Cary Condotta,393
+Douglas,Kenroy School 617,State House,D12-1,Rep,Cary Condotta,178
+Douglas,Grant School 619,State House,D12-1,Rep,Cary Condotta,407
 Douglas,DOUGLAS CO,State House,D12-1,Rep,Cary Condotta,8181
 Grant,Coulee City,State House,D12-1,Rep,Cary Condotta,150
 Grant,Coulee rural west,State House,D12-1,Rep,Cary Condotta,72
@@ -54609,51 +54579,51 @@ Chelan,183,State House,D12-1,NP,write-ins,3
 Chelan,182,State House,D12-1,NP,write-ins,11
 Chelan,190,State House,D12-1,NP,write-ins,5
 Chelan,CHELAN COUNTY,State House,D12-1,NP,write-ins,837
-Douglas,Lee School,State House,D12-1,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-1,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-1,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-1,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-1,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-1,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-1,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-1,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-1,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-1,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-1,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-1,NP,write-ins,
-Douglas,Grant School,State House,D12-1,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-1,NP,write-ins,
-Douglas,Grant School,State House,D12-1,NP,write-ins,
+Douglas,Lee School 401,State House,D12-1,NP,write-ins,
+Douglas,East Wenatchee City 102,State House,D12-1,NP,write-ins,
+Douglas,East Wenatchee City 103,State House,D12-1,NP,write-ins,
+Douglas,East Wenatchee City 104,State House,D12-1,NP,write-ins,
+Douglas,East Wenatchee City 105,State House,D12-1,NP,write-ins,
+Douglas,East Wenatchee City 106,State House,D12-1,NP,write-ins,
+Douglas,East Wenatchee City 107,State House,D12-1,NP,write-ins,
+Douglas,East Wenatchee City 108,State House,D12-1,NP,write-ins,
+Douglas,East Wenatchee City 109,State House,D12-1,NP,write-ins,
+Douglas,East Wenatchee City 111,State House,D12-1,NP,write-ins,
+Douglas,East Wenatchee City 112,State House,D12-1,NP,write-ins,
+Douglas,East Wenatchee City 201,State House,D12-1,NP,write-ins,
+Douglas,Grant School 502,State House,D12-1,NP,write-ins,
+Douglas,East Wenatchee City 203,State House,D12-1,NP,write-ins,
+Douglas,Grant School 504,State House,D12-1,NP,write-ins,
 Douglas,Waterville City Hall,State House,D12-1,NP,write-ins,
-Douglas,VBM,State House,D12-1,NP,write-ins,
-Douglas,VBM,State House,D12-1,NP,write-ins,
-Douglas,VBM,State House,D12-1,NP,write-ins,
+Douglas,VBM 506,State House,D12-1,NP,write-ins,
+Douglas,VBM 507,State House,D12-1,NP,write-ins,
+Douglas,VBM 508,State House,D12-1,NP,write-ins,
 Douglas,Rock Island School,State House,D12-1,NP,write-ins,
 Douglas,Rock Island City,State House,D12-1,NP,write-ins,
-Douglas,VBM,State House,D12-1,NP,write-ins,
-Douglas,VBM,State House,D12-1,NP,write-ins,
-Douglas,VBM,State House,D12-1,NP,write-ins,
-Douglas,VBM,State House,D12-1,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-1,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-1,NP,write-ins,
-Douglas,Kenroy School,State House,D12-1,NP,write-ins,
-Douglas,Lee School,State House,D12-1,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-1,NP,write-ins,
+Douglas,VBM 511,State House,D12-1,NP,write-ins,
+Douglas,VBM 512,State House,D12-1,NP,write-ins,
+Douglas,VBM 513,State House,D12-1,NP,write-ins,
+Douglas,VBM 514,State House,D12-1,NP,write-ins,
+Douglas,East Wenatchee City 215,State House,D12-1,NP,write-ins,
+Douglas,East Wenatchee City 216,State House,D12-1,NP,write-ins,
+Douglas,Kenroy School 518,State House,D12-1,NP,write-ins,
+Douglas,Lee School 601,State House,D12-1,NP,write-ins,
+Douglas,East Wenatchee City 302,State House,D12-1,NP,write-ins,
 Douglas,Bridgeport City,State House,D12-1,NP,write-ins,
-Douglas,VBM,State House,D12-1,NP,write-ins,
-Douglas,VBM,State House,D12-1,NP,write-ins,
-Douglas,VBM,State House,D12-1,NP,write-ins,
-Douglas,VBM,State House,D12-1,NP,write-ins,
-Douglas,VBM,State House,D12-1,NP,write-ins,
+Douglas,VBM 604,State House,D12-1,NP,write-ins,
+Douglas,VBM 605,State House,D12-1,NP,write-ins,
+Douglas,VBM 606,State House,D12-1,NP,write-ins,
+Douglas,VBM 607,State House,D12-1,NP,write-ins,
+Douglas,VBM 608,State House,D12-1,NP,write-ins,
 Douglas,Mansfield Hall,State House,D12-1,NP,write-ins,
 Douglas,Mansfield City,State House,D12-1,NP,write-ins,
 Douglas,Orondo,State House,D12-1,NP,write-ins,
-Douglas,VBM,State House,D12-1,NP,write-ins,
-Douglas,VBM,State House,D12-1,NP,write-ins,
+Douglas,VBM 612,State House,D12-1,NP,write-ins,
+Douglas,VBM 613,State House,D12-1,NP,write-ins,
 Douglas,Coulee Dam Hall,State House,D12-1,NP,write-ins,
-Douglas,Lee School,State House,D12-1,NP,write-ins,
-Douglas,Kenroy School,State House,D12-1,NP,write-ins,
-Douglas,Grant School,State House,D12-1,NP,write-ins,
+Douglas,Lee School 616,State House,D12-1,NP,write-ins,
+Douglas,Kenroy School 617,State House,D12-1,NP,write-ins,
+Douglas,Grant School 619,State House,D12-1,NP,write-ins,
 Douglas,DOUGLAS CO,State House,D12-1,NP,write-ins,
 Grant,Coulee City,State House,D12-1,NP,write-ins,
 Grant,Coulee rural west,State House,D12-1,NP,write-ins,
@@ -54831,51 +54801,51 @@ Chelan,183,State House,D12-2,Rep,Mike Armstrong,187
 Chelan,182,State House,D12-2,Rep,Mike Armstrong,270
 Chelan,190,State House,D12-2,Rep,Mike Armstrong,38
 Chelan,CHELAN COUNTY,State House,D12-2,Rep,Mike Armstrong,17046
-Douglas,Lee School,State House,D12-2,Rep,Mike Armstrong,365
-Douglas,East Wenatchee City,State House,D12-2,Rep,Mike Armstrong,375
-Douglas,East Wenatchee City,State House,D12-2,Rep,Mike Armstrong,128
-Douglas,East Wenatchee City,State House,D12-2,Rep,Mike Armstrong,309
-Douglas,East Wenatchee City,State House,D12-2,Rep,Mike Armstrong,103
-Douglas,East Wenatchee City,State House,D12-2,Rep,Mike Armstrong,246
-Douglas,East Wenatchee City,State House,D12-2,Rep,Mike Armstrong,180
-Douglas,East Wenatchee City,State House,D12-2,Rep,Mike Armstrong,130
-Douglas,East Wenatchee City,State House,D12-2,Rep,Mike Armstrong,188
-Douglas,East Wenatchee City,State House,D12-2,Rep,Mike Armstrong,155
-Douglas,East Wenatchee City,State House,D12-2,Rep,Mike Armstrong,383
-Douglas,East Wenatchee City,State House,D12-2,Rep,Mike Armstrong,203
-Douglas,Grant School,State House,D12-2,Rep,Mike Armstrong,265
-Douglas,East Wenatchee City,State House,D12-2,Rep,Mike Armstrong,333
-Douglas,Grant School,State House,D12-2,Rep,Mike Armstrong,294
+Douglas,Lee School 401,State House,D12-2,Rep,Mike Armstrong,365
+Douglas,East Wenatchee City 102,State House,D12-2,Rep,Mike Armstrong,375
+Douglas,East Wenatchee City 103,State House,D12-2,Rep,Mike Armstrong,128
+Douglas,East Wenatchee City 104,State House,D12-2,Rep,Mike Armstrong,309
+Douglas,East Wenatchee City 105,State House,D12-2,Rep,Mike Armstrong,103
+Douglas,East Wenatchee City 106,State House,D12-2,Rep,Mike Armstrong,246
+Douglas,East Wenatchee City 107,State House,D12-2,Rep,Mike Armstrong,180
+Douglas,East Wenatchee City 108,State House,D12-2,Rep,Mike Armstrong,130
+Douglas,East Wenatchee City 109,State House,D12-2,Rep,Mike Armstrong,188
+Douglas,East Wenatchee City 111,State House,D12-2,Rep,Mike Armstrong,155
+Douglas,East Wenatchee City 112,State House,D12-2,Rep,Mike Armstrong,383
+Douglas,East Wenatchee City 201,State House,D12-2,Rep,Mike Armstrong,203
+Douglas,Grant School 502,State House,D12-2,Rep,Mike Armstrong,265
+Douglas,East Wenatchee City 203,State House,D12-2,Rep,Mike Armstrong,333
+Douglas,Grant School 504,State House,D12-2,Rep,Mike Armstrong,294
 Douglas,Waterville City Hall,State House,D12-2,Rep,Mike Armstrong,362
-Douglas,VBM,State House,D12-2,Rep,Mike Armstrong,100
-Douglas,VBM,State House,D12-2,Rep,Mike Armstrong,49
-Douglas,VBM,State House,D12-2,Rep,Mike Armstrong,25
+Douglas,VBM 506,State House,D12-2,Rep,Mike Armstrong,100
+Douglas,VBM 507,State House,D12-2,Rep,Mike Armstrong,49
+Douglas,VBM 508,State House,D12-2,Rep,Mike Armstrong,25
 Douglas,Rock Island School,State House,D12-2,Rep,Mike Armstrong,242
 Douglas,Rock Island City,State House,D12-2,Rep,Mike Armstrong,88
-Douglas,VBM,State House,D12-2,Rep,Mike Armstrong,52
-Douglas,VBM,State House,D12-2,Rep,Mike Armstrong,27
-Douglas,VBM,State House,D12-2,Rep,Mike Armstrong,42
-Douglas,VBM,State House,D12-2,Rep,Mike Armstrong,8
-Douglas,East Wenatchee City,State House,D12-2,Rep,Mike Armstrong,101
-Douglas,East Wenatchee City,State House,D12-2,Rep,Mike Armstrong,173
-Douglas,Kenroy School,State House,D12-2,Rep,Mike Armstrong,241
-Douglas,Lee School,State House,D12-2,Rep,Mike Armstrong,677
-Douglas,East Wenatchee City,State House,D12-2,Rep,Mike Armstrong,564
+Douglas,VBM 511,State House,D12-2,Rep,Mike Armstrong,52
+Douglas,VBM 512,State House,D12-2,Rep,Mike Armstrong,27
+Douglas,VBM 513,State House,D12-2,Rep,Mike Armstrong,42
+Douglas,VBM 514,State House,D12-2,Rep,Mike Armstrong,8
+Douglas,East Wenatchee City 215,State House,D12-2,Rep,Mike Armstrong,101
+Douglas,East Wenatchee City 216,State House,D12-2,Rep,Mike Armstrong,173
+Douglas,Kenroy School 518,State House,D12-2,Rep,Mike Armstrong,241
+Douglas,Lee School 601,State House,D12-2,Rep,Mike Armstrong,677
+Douglas,East Wenatchee City 302,State House,D12-2,Rep,Mike Armstrong,564
 Douglas,Bridgeport City,State House,D12-2,Rep,Mike Armstrong,190
-Douglas,VBM,State House,D12-2,Rep,Mike Armstrong,53
-Douglas,VBM,State House,D12-2,Rep,Mike Armstrong,141
-Douglas,VBM,State House,D12-2,Rep,Mike Armstrong,11
-Douglas,VBM,State House,D12-2,Rep,Mike Armstrong,32
-Douglas,VBM,State House,D12-2,Rep,Mike Armstrong,21
+Douglas,VBM 604,State House,D12-2,Rep,Mike Armstrong,53
+Douglas,VBM 605,State House,D12-2,Rep,Mike Armstrong,141
+Douglas,VBM 606,State House,D12-2,Rep,Mike Armstrong,11
+Douglas,VBM 607,State House,D12-2,Rep,Mike Armstrong,32
+Douglas,VBM 608,State House,D12-2,Rep,Mike Armstrong,21
 Douglas,Mansfield Hall,State House,D12-2,Rep,Mike Armstrong,64
 Douglas,Mansfield City,State House,D12-2,Rep,Mike Armstrong,118
 Douglas,Orondo,State House,D12-2,Rep,Mike Armstrong,242
-Douglas,VBM,State House,D12-2,Rep,Mike Armstrong,21
-Douglas,VBM,State House,D12-2,Rep,Mike Armstrong,25
+Douglas,VBM 612,State House,D12-2,Rep,Mike Armstrong,21
+Douglas,VBM 613,State House,D12-2,Rep,Mike Armstrong,25
 Douglas,Coulee Dam Hall,State House,D12-2,Rep,Mike Armstrong,49
-Douglas,Lee School,State House,D12-2,Rep,Mike Armstrong,402
-Douglas,Kenroy School,State House,D12-2,Rep,Mike Armstrong,179
-Douglas,Grant School,State House,D12-2,Rep,Mike Armstrong,415
+Douglas,Lee School 616,State House,D12-2,Rep,Mike Armstrong,402
+Douglas,Kenroy School 617,State House,D12-2,Rep,Mike Armstrong,179
+Douglas,Grant School 619,State House,D12-2,Rep,Mike Armstrong,415
 Douglas,DOUGLAS CO,State House,D12-2,Rep,Mike Armstrong,8371
 Grant,Coulee City,State House,D12-2,Rep,Mike Armstrong,146
 Grant,Coulee rural west,State House,D12-2,Rep,Mike Armstrong,72
@@ -55053,51 +55023,51 @@ Chelan,183,State House,D12-2,NP,write-ins,4
 Chelan,182,State House,D12-2,NP,write-ins,8
 Chelan,190,State House,D12-2,NP,write-ins,3
 Chelan,CHELAN COUNTY,State House,D12-2,NP,write-ins,525
-Douglas,Lee School,State House,D12-2,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-2,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-2,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-2,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-2,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-2,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-2,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-2,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-2,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-2,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-2,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-2,NP,write-ins,
-Douglas,Grant School,State House,D12-2,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-2,NP,write-ins,
-Douglas,Grant School,State House,D12-2,NP,write-ins,
+Douglas,Lee School 401,State House,D12-2,NP,write-ins,
+Douglas,East Wenatchee City 102,State House,D12-2,NP,write-ins,
+Douglas,East Wenatchee City 103,State House,D12-2,NP,write-ins,
+Douglas,East Wenatchee City 104,State House,D12-2,NP,write-ins,
+Douglas,East Wenatchee City 105,State House,D12-2,NP,write-ins,
+Douglas,East Wenatchee City 106,State House,D12-2,NP,write-ins,
+Douglas,East Wenatchee City 107,State House,D12-2,NP,write-ins,
+Douglas,East Wenatchee City 108,State House,D12-2,NP,write-ins,
+Douglas,East Wenatchee City 109,State House,D12-2,NP,write-ins,
+Douglas,East Wenatchee City 111,State House,D12-2,NP,write-ins,
+Douglas,East Wenatchee City 112,State House,D12-2,NP,write-ins,
+Douglas,East Wenatchee City 201,State House,D12-2,NP,write-ins,
+Douglas,Grant School 502,State House,D12-2,NP,write-ins,
+Douglas,East Wenatchee City 203,State House,D12-2,NP,write-ins,
+Douglas,Grant School 504,State House,D12-2,NP,write-ins,
 Douglas,Waterville City Hall,State House,D12-2,NP,write-ins,
-Douglas,VBM,State House,D12-2,NP,write-ins,
-Douglas,VBM,State House,D12-2,NP,write-ins,
-Douglas,VBM,State House,D12-2,NP,write-ins,
+Douglas,VBM 506,State House,D12-2,NP,write-ins,
+Douglas,VBM 507,State House,D12-2,NP,write-ins,
+Douglas,VBM 508,State House,D12-2,NP,write-ins,
 Douglas,Rock Island School,State House,D12-2,NP,write-ins,
 Douglas,Rock Island City,State House,D12-2,NP,write-ins,
-Douglas,VBM,State House,D12-2,NP,write-ins,
-Douglas,VBM,State House,D12-2,NP,write-ins,
-Douglas,VBM,State House,D12-2,NP,write-ins,
-Douglas,VBM,State House,D12-2,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-2,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-2,NP,write-ins,
-Douglas,Kenroy School,State House,D12-2,NP,write-ins,
-Douglas,Lee School,State House,D12-2,NP,write-ins,
-Douglas,East Wenatchee City,State House,D12-2,NP,write-ins,
+Douglas,VBM 511,State House,D12-2,NP,write-ins,
+Douglas,VBM 512,State House,D12-2,NP,write-ins,
+Douglas,VBM 513,State House,D12-2,NP,write-ins,
+Douglas,VBM 514,State House,D12-2,NP,write-ins,
+Douglas,East Wenatchee City 215,State House,D12-2,NP,write-ins,
+Douglas,East Wenatchee City 216,State House,D12-2,NP,write-ins,
+Douglas,Kenroy School 518,State House,D12-2,NP,write-ins,
+Douglas,Lee School 601,State House,D12-2,NP,write-ins,
+Douglas,East Wenatchee City 302,State House,D12-2,NP,write-ins,
 Douglas,Bridgeport City,State House,D12-2,NP,write-ins,
-Douglas,VBM,State House,D12-2,NP,write-ins,
-Douglas,VBM,State House,D12-2,NP,write-ins,
-Douglas,VBM,State House,D12-2,NP,write-ins,
-Douglas,VBM,State House,D12-2,NP,write-ins,
-Douglas,VBM,State House,D12-2,NP,write-ins,
+Douglas,VBM 604,State House,D12-2,NP,write-ins,
+Douglas,VBM 605,State House,D12-2,NP,write-ins,
+Douglas,VBM 606,State House,D12-2,NP,write-ins,
+Douglas,VBM 607,State House,D12-2,NP,write-ins,
+Douglas,VBM 608,State House,D12-2,NP,write-ins,
 Douglas,Mansfield Hall,State House,D12-2,NP,write-ins,
 Douglas,Mansfield City,State House,D12-2,NP,write-ins,
 Douglas,Orondo,State House,D12-2,NP,write-ins,
-Douglas,VBM,State House,D12-2,NP,write-ins,
-Douglas,VBM,State House,D12-2,NP,write-ins,
+Douglas,VBM 612,State House,D12-2,NP,write-ins,
+Douglas,VBM 613,State House,D12-2,NP,write-ins,
 Douglas,Coulee Dam Hall,State House,D12-2,NP,write-ins,
-Douglas,Lee School,State House,D12-2,NP,write-ins,
-Douglas,Kenroy School,State House,D12-2,NP,write-ins,
-Douglas,Grant School,State House,D12-2,NP,write-ins,
+Douglas,Lee School 616,State House,D12-2,NP,write-ins,
+Douglas,Kenroy School 617,State House,D12-2,NP,write-ins,
+Douglas,Grant School 619,State House,D12-2,NP,write-ins,
 Douglas,DOUGLAS CO,State House,D12-2,NP,write-ins,
 Grant,Coulee City,State House,D12-2,NP,write-ins,
 Grant,Coulee rural west,State House,D12-2,NP,write-ins,
@@ -56788,21 +56758,21 @@ Franklin,Pasco 31,State House,D16-1,Dem,George Fearing,228
 Franklin,Pasco 32,State House,D16-1,Dem,George Fearing,203
 Franklin,Pasco 33,State House,D16-1,Dem,George Fearing,193
 Franklin,Pasco 34,State House,D16-1,Dem,George Fearing,22
-Franklin,Riverview,State House,D16-1,Dem,George Fearing,18
-Franklin,Riverview,State House,D16-1,Dem,George Fearing,65
-Franklin,Riverview,State House,D16-1,Dem,George Fearing,64
-Franklin,Riverview,State House,D16-1,Dem,George Fearing,36
-Franklin,Riverview,State House,D16-1,Dem,George Fearing,25
-Franklin,Riverview,State House,D16-1,Dem,George Fearing,79
-Franklin,Riverview,State House,D16-1,Dem,George Fearing,126
-Franklin,Riverview,State House,D16-1,Dem,George Fearing,97
-Franklin,Riverview,State House,D16-1,Dem,George Fearing,5
-Franklin,Riverview,State House,D16-1,Dem,George Fearing,35
-Franklin,Riverview,State House,D16-1,Dem,George Fearing,30
-Franklin,Riverview,State House,D16-1,Dem,George Fearing,45
-Franklin,Riverview,State House,D16-1,Dem,George Fearing,78
-Franklin,Riverview,State House,D16-1,Dem,George Fearing,18
-Franklin,Riverview,State House,D16-1,Dem,George Fearing,35
+Franklin,Riverview 035,State House,D16-1,Dem,George Fearing,18
+Franklin,Riverview 036,State House,D16-1,Dem,George Fearing,65
+Franklin,Riverview 037,State House,D16-1,Dem,George Fearing,64
+Franklin,Riverview 038,State House,D16-1,Dem,George Fearing,36
+Franklin,Riverview 039,State House,D16-1,Dem,George Fearing,25
+Franklin,Riverview 040,State House,D16-1,Dem,George Fearing,79
+Franklin,Riverview 041,State House,D16-1,Dem,George Fearing,126
+Franklin,Riverview 042,State House,D16-1,Dem,George Fearing,97
+Franklin,Riverview 043,State House,D16-1,Dem,George Fearing,5
+Franklin,Riverview 044,State House,D16-1,Dem,George Fearing,35
+Franklin,Riverview 045,State House,D16-1,Dem,George Fearing,30
+Franklin,Riverview 046,State House,D16-1,Dem,George Fearing,45
+Franklin,Riverview 047,State House,D16-1,Dem,George Fearing,78
+Franklin,Riverview 072,State House,D16-1,Dem,George Fearing,18
+Franklin,Riverview 073,State House,D16-1,Dem,George Fearing,35
 Franklin,FRANKLIN CO,State House,D16-1,Dem,George Fearing,4236
 Walla Walla,Alderbrook,State House,D16-1,Dem,George Fearing,77
 Walla Walla,Alder,State House,D16-1,Dem,George Fearing,63
@@ -57382,21 +57352,21 @@ Franklin,Pasco 31,State House,D16-1,Rep,Maureen Walsh,362
 Franklin,Pasco 32,State House,D16-1,Rep,Maureen Walsh,294
 Franklin,Pasco 33,State House,D16-1,Rep,Maureen Walsh,343
 Franklin,Pasco 34,State House,D16-1,Rep,Maureen Walsh,42
-Franklin,Riverview,State House,D16-1,Rep,Maureen Walsh,40
-Franklin,Riverview,State House,D16-1,Rep,Maureen Walsh,128
-Franklin,Riverview,State House,D16-1,Rep,Maureen Walsh,148
-Franklin,Riverview,State House,D16-1,Rep,Maureen Walsh,65
-Franklin,Riverview,State House,D16-1,Rep,Maureen Walsh,92
-Franklin,Riverview,State House,D16-1,Rep,Maureen Walsh,135
-Franklin,Riverview,State House,D16-1,Rep,Maureen Walsh,193
-Franklin,Riverview,State House,D16-1,Rep,Maureen Walsh,167
-Franklin,Riverview,State House,D16-1,Rep,Maureen Walsh,6
-Franklin,Riverview,State House,D16-1,Rep,Maureen Walsh,119
-Franklin,Riverview,State House,D16-1,Rep,Maureen Walsh,85
-Franklin,Riverview,State House,D16-1,Rep,Maureen Walsh,102
-Franklin,Riverview,State House,D16-1,Rep,Maureen Walsh,106
-Franklin,Riverview,State House,D16-1,Rep,Maureen Walsh,81
-Franklin,Riverview,State House,D16-1,Rep,Maureen Walsh,99
+Franklin,Riverview 035,State House,D16-1,Rep,Maureen Walsh,40
+Franklin,Riverview 036,State House,D16-1,Rep,Maureen Walsh,128
+Franklin,Riverview 037,State House,D16-1,Rep,Maureen Walsh,148
+Franklin,Riverview 038,State House,D16-1,Rep,Maureen Walsh,65
+Franklin,Riverview 039,State House,D16-1,Rep,Maureen Walsh,92
+Franklin,Riverview 040,State House,D16-1,Rep,Maureen Walsh,135
+Franklin,Riverview 041,State House,D16-1,Rep,Maureen Walsh,193
+Franklin,Riverview 042,State House,D16-1,Rep,Maureen Walsh,167
+Franklin,Riverview 043,State House,D16-1,Rep,Maureen Walsh,6
+Franklin,Riverview 044,State House,D16-1,Rep,Maureen Walsh,119
+Franklin,Riverview 045,State House,D16-1,Rep,Maureen Walsh,85
+Franklin,Riverview 046,State House,D16-1,Rep,Maureen Walsh,102
+Franklin,Riverview 047,State House,D16-1,Rep,Maureen Walsh,106
+Franklin,Riverview 072,State House,D16-1,Rep,Maureen Walsh,81
+Franklin,Riverview 073,State House,D16-1,Rep,Maureen Walsh,99
 Franklin,FRANKLIN CO,State House,D16-1,Rep,Maureen Walsh,5904
 Walla Walla,Alderbrook,State House,D16-1,Rep,Maureen Walsh,165
 Walla Walla,Alder,State House,D16-1,Rep,Maureen Walsh,94
@@ -57976,21 +57946,21 @@ Franklin,Pasco 31,State House,D16-2,Dem,Bill Grant,300
 Franklin,Pasco 32,State House,D16-2,Dem,Bill Grant,281
 Franklin,Pasco 33,State House,D16-2,Dem,Bill Grant,279
 Franklin,Pasco 34,State House,D16-2,Dem,Bill Grant,36
-Franklin,Riverview,State House,D16-2,Dem,Bill Grant,30
-Franklin,Riverview,State House,D16-2,Dem,Bill Grant,117
-Franklin,Riverview,State House,D16-2,Dem,Bill Grant,119
-Franklin,Riverview,State House,D16-2,Dem,Bill Grant,55
-Franklin,Riverview,State House,D16-2,Dem,Bill Grant,59
-Franklin,Riverview,State House,D16-2,Dem,Bill Grant,119
-Franklin,Riverview,State House,D16-2,Dem,Bill Grant,178
-Franklin,Riverview,State House,D16-2,Dem,Bill Grant,140
-Franklin,Riverview,State House,D16-2,Dem,Bill Grant,5
-Franklin,Riverview,State House,D16-2,Dem,Bill Grant,80
-Franklin,Riverview,State House,D16-2,Dem,Bill Grant,61
-Franklin,Riverview,State House,D16-2,Dem,Bill Grant,72
-Franklin,Riverview,State House,D16-2,Dem,Bill Grant,97
-Franklin,Riverview,State House,D16-2,Dem,Bill Grant,46
-Franklin,Riverview,State House,D16-2,Dem,Bill Grant,59
+Franklin,Riverview 035,State House,D16-2,Dem,Bill Grant,30
+Franklin,Riverview 036,State House,D16-2,Dem,Bill Grant,117
+Franklin,Riverview 037,State House,D16-2,Dem,Bill Grant,119
+Franklin,Riverview 038,State House,D16-2,Dem,Bill Grant,55
+Franklin,Riverview 039,State House,D16-2,Dem,Bill Grant,59
+Franklin,Riverview 040,State House,D16-2,Dem,Bill Grant,119
+Franklin,Riverview 041,State House,D16-2,Dem,Bill Grant,178
+Franklin,Riverview 042,State House,D16-2,Dem,Bill Grant,140
+Franklin,Riverview 043,State House,D16-2,Dem,Bill Grant,5
+Franklin,Riverview 044,State House,D16-2,Dem,Bill Grant,80
+Franklin,Riverview 045,State House,D16-2,Dem,Bill Grant,61
+Franklin,Riverview 046,State House,D16-2,Dem,Bill Grant,72
+Franklin,Riverview 047,State House,D16-2,Dem,Bill Grant,97
+Franklin,Riverview 072,State House,D16-2,Dem,Bill Grant,46
+Franklin,Riverview 073,State House,D16-2,Dem,Bill Grant,59
 Franklin,FRANKLIN CO,State House,D16-2,Dem,Bill Grant,5932
 Walla Walla,Alderbrook,State House,D16-2,Dem,Bill Grant,150
 Walla Walla,Alder,State House,D16-2,Dem,Bill Grant,106
@@ -58570,21 +58540,21 @@ Franklin,Pasco 31,State House,D16-2,Rep,Kevin Young,291
 Franklin,Pasco 32,State House,D16-2,Rep,Kevin Young,214
 Franklin,Pasco 33,State House,D16-2,Rep,Kevin Young,259
 Franklin,Pasco 34,State House,D16-2,Rep,Kevin Young,28
-Franklin,Riverview,State House,D16-2,Rep,Kevin Young,28
-Franklin,Riverview,State House,D16-2,Rep,Kevin Young,75
-Franklin,Riverview,State House,D16-2,Rep,Kevin Young,97
-Franklin,Riverview,State House,D16-2,Rep,Kevin Young,46
-Franklin,Riverview,State House,D16-2,Rep,Kevin Young,61
-Franklin,Riverview,State House,D16-2,Rep,Kevin Young,91
-Franklin,Riverview,State House,D16-2,Rep,Kevin Young,142
-Franklin,Riverview,State House,D16-2,Rep,Kevin Young,128
-Franklin,Riverview,State House,D16-2,Rep,Kevin Young,7
-Franklin,Riverview,State House,D16-2,Rep,Kevin Young,81
-Franklin,Riverview,State House,D16-2,Rep,Kevin Young,55
-Franklin,Riverview,State House,D16-2,Rep,Kevin Young,75
-Franklin,Riverview,State House,D16-2,Rep,Kevin Young,92
-Franklin,Riverview,State House,D16-2,Rep,Kevin Young,54
-Franklin,Riverview,State House,D16-2,Rep,Kevin Young,75
+Franklin,Riverview 035,State House,D16-2,Rep,Kevin Young,28
+Franklin,Riverview 036,State House,D16-2,Rep,Kevin Young,75
+Franklin,Riverview 037,State House,D16-2,Rep,Kevin Young,97
+Franklin,Riverview 038,State House,D16-2,Rep,Kevin Young,46
+Franklin,Riverview 039,State House,D16-2,Rep,Kevin Young,61
+Franklin,Riverview 040,State House,D16-2,Rep,Kevin Young,91
+Franklin,Riverview 041,State House,D16-2,Rep,Kevin Young,142
+Franklin,Riverview 042,State House,D16-2,Rep,Kevin Young,128
+Franklin,Riverview 043,State House,D16-2,Rep,Kevin Young,7
+Franklin,Riverview 044,State House,D16-2,Rep,Kevin Young,81
+Franklin,Riverview 045,State House,D16-2,Rep,Kevin Young,55
+Franklin,Riverview 046,State House,D16-2,Rep,Kevin Young,75
+Franklin,Riverview 047,State House,D16-2,Rep,Kevin Young,92
+Franklin,Riverview 072,State House,D16-2,Rep,Kevin Young,54
+Franklin,Riverview 073,State House,D16-2,Rep,Kevin Young,75
 Franklin,FRANKLIN CO,State House,D16-2,Rep,Kevin Young,4275
 Walla Walla,Alderbrook,State House,D16-2,Rep,Kevin Young,95
 Walla Walla,Alder,State House,D16-2,Rep,Kevin Young,51
@@ -63280,24 +63250,24 @@ Grays Harbor,Elma 0302,State Senate,D35,Dem,Tim Sheldon,421
 Grays Harbor,McCleary 0501,State Senate,D35,Dem,Tim Sheldon,294
 Grays Harbor,Oakville 0701,State Senate,D35,Dem,Tim Sheldon,108
 Grays Harbor,GRAYS HARBOR CO,State Senate,D35,Dem,Tim Sheldon,2837
-Kitsap,BREMERTON,State Senate,D35,Dem,Tim Sheldon,4
-Kitsap,BREMERTON,State Senate,D35,Dem,Tim Sheldon,362
-Kitsap,BREMERTON,State Senate,D35,Dem,Tim Sheldon,320
-Kitsap,BREMERTON,State Senate,D35,Dem,Tim Sheldon,459
-Kitsap,BREMERTON,State Senate,D35,Dem,Tim Sheldon,68
-Kitsap,BREMERTON,State Senate,D35,Dem,Tim Sheldon,507
-Kitsap,BREMERTON,State Senate,D35,Dem,Tim Sheldon,762
-Kitsap,BREMERTON,State Senate,D35,Dem,Tim Sheldon,362
+Kitsap,BREMERTON 007,State Senate,D35,Dem,Tim Sheldon,4
+Kitsap,BREMERTON 013,State Senate,D35,Dem,Tim Sheldon,362
+Kitsap,BREMERTON 029,State Senate,D35,Dem,Tim Sheldon,320
+Kitsap,BREMERTON 031,State Senate,D35,Dem,Tim Sheldon,459
+Kitsap,BREMERTON 032,State Senate,D35,Dem,Tim Sheldon,68
+Kitsap,BREMERTON 037,State Senate,D35,Dem,Tim Sheldon,507
+Kitsap,BREMERTON 052,State Senate,D35,Dem,Tim Sheldon,762
+Kitsap,BREMERTON 054,State Senate,D35,Dem,Tim Sheldon,362
 Kitsap,SHERIDAN,State Senate,D35,Dem,Tim Sheldon,131
 Kitsap,ROCKY,State Senate,D35,Dem,Tim Sheldon,468
 Kitsap,RIDGEWAY,State Senate,D35,Dem,Tim Sheldon,103
 Kitsap,KITSAP,State Senate,D35,Dem,Tim Sheldon,37
 Kitsap,POWERLINE,State Senate,D35,Dem,Tim Sheldon,6
 Kitsap,BAYVIEW,State Senate,D35,Dem,Tim Sheldon,110
-Kitsap,BREMERTON,State Senate,D35,Dem,Tim Sheldon,46
+Kitsap,BREMERTON 088,State Senate,D35,Dem,Tim Sheldon,46
 Kitsap,OLYMPIC,State Senate,D35,Dem,Tim Sheldon,21
 Kitsap,HOOD,State Senate,D35,Dem,Tim Sheldon,19
-Kitsap,BREMERTON,State Senate,D35,Dem,Tim Sheldon,38
+Kitsap,BREMERTON 109,State Senate,D35,Dem,Tim Sheldon,38
 Kitsap,CHARLAND,State Senate,D35,Dem,Tim Sheldon,222
 Kitsap,ALPINE,State Senate,D35,Dem,Tim Sheldon,516
 Kitsap,COUNTRY,State Senate,D35,Dem,Tim Sheldon,238
@@ -63319,8 +63289,8 @@ Kitsap,SUNNYSLOPE,State Senate,D35,Dem,Tim Sheldon,382
 Kitsap,MCCORMICK,State Senate,D35,Dem,Tim Sheldon,774
 Kitsap,DICKENSON,State Senate,D35,Dem,Tim Sheldon,321
 Kitsap,TWIN,State Senate,D35,Dem,Tim Sheldon,91
-Kitsap,BREMERTON,State Senate,D35,Dem,Tim Sheldon,4
-Kitsap,BREMERTON,State Senate,D35,Dem,Tim Sheldon,1
+Kitsap,BREMERTON 293,State Senate,D35,Dem,Tim Sheldon,4
+Kitsap,BREMERTON 296,State Senate,D35,Dem,Tim Sheldon,1
 Kitsap,KITSAP COUNTY,State Senate,D35,Dem,Tim Sheldon,11083
 Mason,Airport,State Senate,D35,Dem,Tim Sheldon,473
 Mason,Allyn,State Senate,D35,Dem,Tim Sheldon,561
@@ -64791,24 +64761,24 @@ Grays Harbor,Elma 0302,State Senate,D35,Rep,Mark Shattuck,121
 Grays Harbor,McCleary 0501,State Senate,D35,Rep,Mark Shattuck,88
 Grays Harbor,Oakville 0701,State Senate,D35,Rep,Mark Shattuck,58
 Grays Harbor,GRAYS HARBOR CO,State Senate,D35,Rep,Mark Shattuck,1012
-Kitsap,BREMERTON,State Senate,D35,Rep,Mark Shattuck,6
-Kitsap,BREMERTON,State Senate,D35,Rep,Mark Shattuck,114
-Kitsap,BREMERTON,State Senate,D35,Rep,Mark Shattuck,85
-Kitsap,BREMERTON,State Senate,D35,Rep,Mark Shattuck,140
-Kitsap,BREMERTON,State Senate,D35,Rep,Mark Shattuck,24
-Kitsap,BREMERTON,State Senate,D35,Rep,Mark Shattuck,192
-Kitsap,BREMERTON,State Senate,D35,Rep,Mark Shattuck,252
-Kitsap,BREMERTON,State Senate,D35,Rep,Mark Shattuck,120
+Kitsap,BREMERTON 007,State Senate,D35,Rep,Mark Shattuck,6
+Kitsap,BREMERTON 013,State Senate,D35,Rep,Mark Shattuck,114
+Kitsap,BREMERTON 029,State Senate,D35,Rep,Mark Shattuck,85
+Kitsap,BREMERTON 031,State Senate,D35,Rep,Mark Shattuck,140
+Kitsap,BREMERTON 032,State Senate,D35,Rep,Mark Shattuck,24
+Kitsap,BREMERTON 037,State Senate,D35,Rep,Mark Shattuck,192
+Kitsap,BREMERTON 052,State Senate,D35,Rep,Mark Shattuck,252
+Kitsap,BREMERTON 054,State Senate,D35,Rep,Mark Shattuck,120
 Kitsap,SHERIDAN,State Senate,D35,Rep,Mark Shattuck,44
 Kitsap,ROCKY,State Senate,D35,Rep,Mark Shattuck,186
 Kitsap,RIDGEWAY,State Senate,D35,Rep,Mark Shattuck,48
 Kitsap,KITSAP,State Senate,D35,Rep,Mark Shattuck,4
 Kitsap,POWERLINE,State Senate,D35,Rep,Mark Shattuck,5
 Kitsap,BAYVIEW,State Senate,D35,Rep,Mark Shattuck,30
-Kitsap,BREMERTON,State Senate,D35,Rep,Mark Shattuck,24
+Kitsap,BREMERTON 088,State Senate,D35,Rep,Mark Shattuck,24
 Kitsap,OLYMPIC,State Senate,D35,Rep,Mark Shattuck,8
 Kitsap,HOOD,State Senate,D35,Rep,Mark Shattuck,7
-Kitsap,BREMERTON,State Senate,D35,Rep,Mark Shattuck,24
+Kitsap,BREMERTON 109,State Senate,D35,Rep,Mark Shattuck,24
 Kitsap,CHARLAND,State Senate,D35,Rep,Mark Shattuck,93
 Kitsap,ALPINE,State Senate,D35,Rep,Mark Shattuck,251
 Kitsap,COUNTRY,State Senate,D35,Rep,Mark Shattuck,95
@@ -64830,8 +64800,8 @@ Kitsap,SUNNYSLOPE,State Senate,D35,Rep,Mark Shattuck,201
 Kitsap,MCCORMICK,State Senate,D35,Rep,Mark Shattuck,319
 Kitsap,DICKENSON,State Senate,D35,Rep,Mark Shattuck,171
 Kitsap,TWIN,State Senate,D35,Rep,Mark Shattuck,31
-Kitsap,BREMERTON,State Senate,D35,Rep,Mark Shattuck,0
-Kitsap,BREMERTON,State Senate,D35,Rep,Mark Shattuck,0
+Kitsap,BREMERTON 293,State Senate,D35,Rep,Mark Shattuck,0
+Kitsap,BREMERTON 296,State Senate,D35,Rep,Mark Shattuck,0
 Kitsap,KITSAP COUNTY,State Senate,D35,Rep,Mark Shattuck,4737
 Mason,Airport,State Senate,D35,Rep,Mark Shattuck,197
 Mason,Allyn,State Senate,D35,Rep,Mark Shattuck,220
@@ -66302,24 +66272,24 @@ Grays Harbor,Elma 0302,State House,D35-1,Dem,Kathy Haigh,369
 Grays Harbor,McCleary 0501,State House,D35-1,Dem,Kathy Haigh,250
 Grays Harbor,Oakville 0701,State House,D35-1,Dem,Kathy Haigh,97
 Grays Harbor,GRAYS HARBOR CO,State House,D35-1,Dem,Kathy Haigh,2361
-Kitsap,BREMERTON,State House,D35-1,Dem,Kathy Haigh,8
-Kitsap,BREMERTON,State House,D35-1,Dem,Kathy Haigh,361
-Kitsap,BREMERTON,State House,D35-1,Dem,Kathy Haigh,303
-Kitsap,BREMERTON,State House,D35-1,Dem,Kathy Haigh,418
-Kitsap,BREMERTON,State House,D35-1,Dem,Kathy Haigh,76
-Kitsap,BREMERTON,State House,D35-1,Dem,Kathy Haigh,434
-Kitsap,BREMERTON,State House,D35-1,Dem,Kathy Haigh,689
-Kitsap,BREMERTON,State House,D35-1,Dem,Kathy Haigh,302
+Kitsap,BREMERTON 007,State House,D35-1,Dem,Kathy Haigh,8
+Kitsap,BREMERTON 013,State House,D35-1,Dem,Kathy Haigh,361
+Kitsap,BREMERTON 029,State House,D35-1,Dem,Kathy Haigh,303
+Kitsap,BREMERTON 031,State House,D35-1,Dem,Kathy Haigh,418
+Kitsap,BREMERTON 032,State House,D35-1,Dem,Kathy Haigh,76
+Kitsap,BREMERTON 037,State House,D35-1,Dem,Kathy Haigh,434
+Kitsap,BREMERTON 052,State House,D35-1,Dem,Kathy Haigh,689
+Kitsap,BREMERTON 054,State House,D35-1,Dem,Kathy Haigh,302
 Kitsap,SHERIDAN,State House,D35-1,Dem,Kathy Haigh,116
 Kitsap,ROCKY,State House,D35-1,Dem,Kathy Haigh,436
 Kitsap,RIDGEWAY,State House,D35-1,Dem,Kathy Haigh,86
 Kitsap,KITSAP,State House,D35-1,Dem,Kathy Haigh,27
 Kitsap,POWERLINE,State House,D35-1,Dem,Kathy Haigh,7
 Kitsap,BAYVIEW,State House,D35-1,Dem,Kathy Haigh,97
-Kitsap,BREMERTON,State House,D35-1,Dem,Kathy Haigh,35
+Kitsap,BREMERTON 088,State House,D35-1,Dem,Kathy Haigh,35
 Kitsap,OLYMPIC,State House,D35-1,Dem,Kathy Haigh,19
 Kitsap,HOOD,State House,D35-1,Dem,Kathy Haigh,16
-Kitsap,BREMERTON,State House,D35-1,Dem,Kathy Haigh,32
+Kitsap,BREMERTON 109,State House,D35-1,Dem,Kathy Haigh,32
 Kitsap,CHARLAND,State House,D35-1,Dem,Kathy Haigh,183
 Kitsap,ALPINE,State House,D35-1,Dem,Kathy Haigh,431
 Kitsap,COUNTRY,State House,D35-1,Dem,Kathy Haigh,204
@@ -66341,8 +66311,8 @@ Kitsap,SUNNYSLOPE,State House,D35-1,Dem,Kathy Haigh,304
 Kitsap,MCCORMICK,State House,D35-1,Dem,Kathy Haigh,574
 Kitsap,DICKENSON,State House,D35-1,Dem,Kathy Haigh,284
 Kitsap,TWIN,State House,D35-1,Dem,Kathy Haigh,82
-Kitsap,BREMERTON,State House,D35-1,Dem,Kathy Haigh,4
-Kitsap,BREMERTON,State House,D35-1,Dem,Kathy Haigh,1
+Kitsap,BREMERTON 293,State House,D35-1,Dem,Kathy Haigh,4
+Kitsap,BREMERTON 296,State House,D35-1,Dem,Kathy Haigh,1
 Kitsap,KITSAP COUNTY,State House,D35-1,Dem,Kathy Haigh,9228
 Mason,Airport,State House,D35-1,Dem,Kathy Haigh,419
 Mason,Allyn,State House,D35-1,Dem,Kathy Haigh,441
@@ -67105,22 +67075,22 @@ Snohomish,SNOHOMISH CO,State House,D39-1,Dem,Scott Olsen,14838
 Whatcom,Newhalem,State House,D39-1,Dem,Scott Olsen,12
 Whatcom,WHATCOM CO,State House,D39-1,Dem,Scott Olsen,12
 San Juan,Decatur,State House,D40-1,Dem,Dave Quall,51
-San Juan,Orcas,State House,D40-1,Dem,Dave Quall,698
-San Juan,Orcas,State House,D40-1,Dem,Dave Quall,465
-San Juan,Orcas,State House,D40-1,Dem,Dave Quall,407
-San Juan,Orcas,State House,D40-1,Dem,Dave Quall,440
-San Juan,Lopez,State House,D40-1,Dem,Dave Quall,600
-San Juan,Lopez,State House,D40-1,Dem,Dave Quall,467
+San Juan,Orcas 002,State House,D40-1,Dem,Dave Quall,698
+San Juan,Orcas 003,State House,D40-1,Dem,Dave Quall,465
+San Juan,Orcas 004,State House,D40-1,Dem,Dave Quall,407
+San Juan,Orcas 005,State House,D40-1,Dem,Dave Quall,440
+San Juan,Lopez 006,State House,D40-1,Dem,Dave Quall,600
+San Juan,Lopez 007,State House,D40-1,Dem,Dave Quall,467
 San Juan,Shaw,State House,D40-1,Dem,Dave Quall,110
 San Juan,Stuart,State House,D40-1,Dem,Dave Quall,22
-San Juan,San Juan,State House,D40-1,Dem,Dave Quall,665
-San Juan,San Juan,State House,D40-1,Dem,Dave Quall,501
-San Juan,San Juan,State House,D40-1,Dem,Dave Quall,242
-San Juan,San Juan,State House,D40-1,Dem,Dave Quall,424
-San Juan,San Juan,State House,D40-1,Dem,Dave Quall,436
+San Juan,San Juan 010,State House,D40-1,Dem,Dave Quall,665
+San Juan,San Juan 011,State House,D40-1,Dem,Dave Quall,501
+San Juan,San Juan 012,State House,D40-1,Dem,Dave Quall,242
+San Juan,San Juan 013,State House,D40-1,Dem,Dave Quall,424
+San Juan,San Juan 014,State House,D40-1,Dem,Dave Quall,436
 San Juan,Waldron,State House,D40-1,Dem,Dave Quall,80
-San Juan,Friday Harbor,State House,D40-1,Dem,Dave Quall,324
-San Juan,Friday Harbor,State House,D40-1,Dem,Dave Quall,253
+San Juan,Friday Harbor 101,State House,D40-1,Dem,Dave Quall,324
+San Juan,Friday Harbor 102,State House,D40-1,Dem,Dave Quall,253
 San Juan,SAN JUAN CO,State House,D40-1,Dem,Dave Quall,6185
 Skagit,102,State House,D40-1,Dem,Dave Quall,172
 Skagit,103,State House,D40-1,Dem,Dave Quall,131
@@ -68268,24 +68238,24 @@ Grays Harbor,Elma 0302,State House,D35-1,Rep,Marco Brown,181
 Grays Harbor,McCleary 0501,State House,D35-1,Rep,Marco Brown,124
 Grays Harbor,Oakville 0701,State House,D35-1,Rep,Marco Brown,68
 Grays Harbor,GRAYS HARBOR CO,State House,D35-1,Rep,Marco Brown,1447
-Kitsap,BREMERTON,State House,D35-1,Rep,Marco Brown,6
-Kitsap,BREMERTON,State House,D35-1,Rep,Marco Brown,141
-Kitsap,BREMERTON,State House,D35-1,Rep,Marco Brown,122
-Kitsap,BREMERTON,State House,D35-1,Rep,Marco Brown,203
-Kitsap,BREMERTON,State House,D35-1,Rep,Marco Brown,22
-Kitsap,BREMERTON,State House,D35-1,Rep,Marco Brown,271
-Kitsap,BREMERTON,State House,D35-1,Rep,Marco Brown,343
-Kitsap,BREMERTON,State House,D35-1,Rep,Marco Brown,186
+Kitsap,BREMERTON 007,State House,D35-1,Rep,Marco Brown,6
+Kitsap,BREMERTON 013,State House,D35-1,Rep,Marco Brown,141
+Kitsap,BREMERTON 029,State House,D35-1,Rep,Marco Brown,122
+Kitsap,BREMERTON 031,State House,D35-1,Rep,Marco Brown,203
+Kitsap,BREMERTON 032,State House,D35-1,Rep,Marco Brown,22
+Kitsap,BREMERTON 037,State House,D35-1,Rep,Marco Brown,271
+Kitsap,BREMERTON 052,State House,D35-1,Rep,Marco Brown,343
+Kitsap,BREMERTON 054,State House,D35-1,Rep,Marco Brown,186
 Kitsap,SHERIDAN,State House,D35-1,Rep,Marco Brown,60
 Kitsap,ROCKY,State House,D35-1,Rep,Marco Brown,236
 Kitsap,RIDGEWAY,State House,D35-1,Rep,Marco Brown,66
 Kitsap,KITSAP,State House,D35-1,Rep,Marco Brown,13
 Kitsap,POWERLINE,State House,D35-1,Rep,Marco Brown,4
 Kitsap,BAYVIEW,State House,D35-1,Rep,Marco Brown,45
-Kitsap,BREMERTON,State House,D35-1,Rep,Marco Brown,36
+Kitsap,BREMERTON 088,State House,D35-1,Rep,Marco Brown,36
 Kitsap,OLYMPIC,State House,D35-1,Rep,Marco Brown,12
 Kitsap,HOOD,State House,D35-1,Rep,Marco Brown,14
-Kitsap,BREMERTON,State House,D35-1,Rep,Marco Brown,29
+Kitsap,BREMERTON 109,State House,D35-1,Rep,Marco Brown,29
 Kitsap,CHARLAND,State House,D35-1,Rep,Marco Brown,137
 Kitsap,ALPINE,State House,D35-1,Rep,Marco Brown,343
 Kitsap,COUNTRY,State House,D35-1,Rep,Marco Brown,125
@@ -68307,8 +68277,8 @@ Kitsap,SUNNYSLOPE,State House,D35-1,Rep,Marco Brown,275
 Kitsap,MCCORMICK,State House,D35-1,Rep,Marco Brown,521
 Kitsap,DICKENSON,State House,D35-1,Rep,Marco Brown,205
 Kitsap,TWIN,State House,D35-1,Rep,Marco Brown,46
-Kitsap,BREMERTON,State House,D35-1,Rep,Marco Brown,0
-Kitsap,BREMERTON,State House,D35-1,Rep,Marco Brown,0
+Kitsap,BREMERTON 293,State House,D35-1,Rep,Marco Brown,0
+Kitsap,BREMERTON 296,State House,D35-1,Rep,Marco Brown,0
 Kitsap,KITSAP COUNTY,State House,D35-1,Rep,Marco Brown,6770
 Mason,Airport,State House,D35-1,Rep,Marco Brown,275
 Mason,Allyn,State House,D35-1,Rep,Marco Brown,340
@@ -69071,22 +69041,22 @@ Snohomish,SNOHOMISH CO,State House,D39-1,Rep,Dan Kristiansen,17689
 Whatcom,Newhalem,State House,D39-1,Rep,Dan Kristiansen,5
 Whatcom,WHATCOM CO,State House,D39-1,Rep,Dan Kristiansen,5
 San Juan,Decatur,State House,D40-1,Rep,Doug Revelle,22
-San Juan,Orcas,State House,D40-1,Rep,Doug Revelle,136
-San Juan,Orcas,State House,D40-1,Rep,Doug Revelle,117
-San Juan,Orcas,State House,D40-1,Rep,Doug Revelle,103
-San Juan,Orcas,State House,D40-1,Rep,Doug Revelle,92
-San Juan,Lopez,State House,D40-1,Rep,Doug Revelle,133
-San Juan,Lopez,State House,D40-1,Rep,Doug Revelle,79
+San Juan,Orcas 002,State House,D40-1,Rep,Doug Revelle,136
+San Juan,Orcas 003,State House,D40-1,Rep,Doug Revelle,117
+San Juan,Orcas 004,State House,D40-1,Rep,Doug Revelle,103
+San Juan,Orcas 005,State House,D40-1,Rep,Doug Revelle,92
+San Juan,Lopez 006,State House,D40-1,Rep,Doug Revelle,133
+San Juan,Lopez 007,State House,D40-1,Rep,Doug Revelle,79
 San Juan,Shaw,State House,D40-1,Rep,Doug Revelle,34
 San Juan,Stuart,State House,D40-1,Rep,Doug Revelle,10
-San Juan,San Juan,State House,D40-1,Rep,Doug Revelle,193
-San Juan,San Juan,State House,D40-1,Rep,Doug Revelle,152
-San Juan,San Juan,State House,D40-1,Rep,Doug Revelle,130
-San Juan,San Juan,State House,D40-1,Rep,Doug Revelle,145
-San Juan,San Juan,State House,D40-1,Rep,Doug Revelle,95
+San Juan,San Juan 010,State House,D40-1,Rep,Doug Revelle,193
+San Juan,San Juan 011,State House,D40-1,Rep,Doug Revelle,152
+San Juan,San Juan 012,State House,D40-1,Rep,Doug Revelle,130
+San Juan,San Juan 013,State House,D40-1,Rep,Doug Revelle,145
+San Juan,San Juan 014,State House,D40-1,Rep,Doug Revelle,95
 San Juan,Waldron,State House,D40-1,Rep,Doug Revelle,1
-San Juan,Friday Harbor,State House,D40-1,Rep,Doug Revelle,86
-San Juan,Friday Harbor,State House,D40-1,Rep,Doug Revelle,77
+San Juan,Friday Harbor 101,State House,D40-1,Rep,Doug Revelle,86
+San Juan,Friday Harbor 102,State House,D40-1,Rep,Doug Revelle,77
 San Juan,SAN JUAN CO,State House,D40-1,Rep,Doug Revelle,1605
 Skagit,102,State House,D40-1,Rep,Doug Revelle,61
 Skagit,103,State House,D40-1,Rep,Doug Revelle,66
@@ -70234,24 +70204,24 @@ Grays Harbor,Elma 0302,State House,D35-2,Dem,William Eickmeyer,376
 Grays Harbor,McCleary 0501,State House,D35-2,Dem,William Eickmeyer,268
 Grays Harbor,Oakville 0701,State House,D35-2,Dem,William Eickmeyer,98
 Grays Harbor,GRAYS HARBOR CO,State House,D35-2,Dem,William Eickmeyer,2521
-Kitsap,BREMERTON,State House,D35-2,Dem,William Eickmeyer,8
-Kitsap,BREMERTON,State House,D35-2,Dem,William Eickmeyer,354
-Kitsap,BREMERTON,State House,D35-2,Dem,William Eickmeyer,294
-Kitsap,BREMERTON,State House,D35-2,Dem,William Eickmeyer,406
-Kitsap,BREMERTON,State House,D35-2,Dem,William Eickmeyer,73
-Kitsap,BREMERTON,State House,D35-2,Dem,William Eickmeyer,404
-Kitsap,BREMERTON,State House,D35-2,Dem,William Eickmeyer,700
-Kitsap,BREMERTON,State House,D35-2,Dem,William Eickmeyer,335
+Kitsap,BREMERTON 007,State House,D35-2,Dem,William Eickmeyer,8
+Kitsap,BREMERTON 013,State House,D35-2,Dem,William Eickmeyer,354
+Kitsap,BREMERTON 029,State House,D35-2,Dem,William Eickmeyer,294
+Kitsap,BREMERTON 031,State House,D35-2,Dem,William Eickmeyer,406
+Kitsap,BREMERTON 032,State House,D35-2,Dem,William Eickmeyer,73
+Kitsap,BREMERTON 037,State House,D35-2,Dem,William Eickmeyer,404
+Kitsap,BREMERTON 052,State House,D35-2,Dem,William Eickmeyer,700
+Kitsap,BREMERTON 054,State House,D35-2,Dem,William Eickmeyer,335
 Kitsap,SHERIDAN,State House,D35-2,Dem,William Eickmeyer,115
 Kitsap,ROCKY,State House,D35-2,Dem,William Eickmeyer,418
 Kitsap,RIDGEWAY,State House,D35-2,Dem,William Eickmeyer,90
 Kitsap,KITSAP,State House,D35-2,Dem,William Eickmeyer,31
 Kitsap,POWERLINE,State House,D35-2,Dem,William Eickmeyer,7
 Kitsap,BAYVIEW,State House,D35-2,Dem,William Eickmeyer,104
-Kitsap,BREMERTON,State House,D35-2,Dem,William Eickmeyer,34
+Kitsap,BREMERTON 088,State House,D35-2,Dem,William Eickmeyer,34
 Kitsap,OLYMPIC,State House,D35-2,Dem,William Eickmeyer,18
 Kitsap,HOOD,State House,D35-2,Dem,William Eickmeyer,12
-Kitsap,BREMERTON,State House,D35-2,Dem,William Eickmeyer,36
+Kitsap,BREMERTON 109,State House,D35-2,Dem,William Eickmeyer,36
 Kitsap,CHARLAND,State House,D35-2,Dem,William Eickmeyer,189
 Kitsap,ALPINE,State House,D35-2,Dem,William Eickmeyer,422
 Kitsap,COUNTRY,State House,D35-2,Dem,William Eickmeyer,204
@@ -70273,8 +70243,8 @@ Kitsap,SUNNYSLOPE,State House,D35-2,Dem,William Eickmeyer,302
 Kitsap,MCCORMICK,State House,D35-2,Dem,William Eickmeyer,633
 Kitsap,DICKENSON,State House,D35-2,Dem,William Eickmeyer,288
 Kitsap,TWIN,State House,D35-2,Dem,William Eickmeyer,81
-Kitsap,BREMERTON,State House,D35-2,Dem,William Eickmeyer,4
-Kitsap,BREMERTON,State House,D35-2,Dem,William Eickmeyer,0
+Kitsap,BREMERTON 293,State House,D35-2,Dem,William Eickmeyer,4
+Kitsap,BREMERTON 296,State House,D35-2,Dem,William Eickmeyer,0
 Kitsap,KITSAP COUNTY,State House,D35-2,Dem,William Eickmeyer,9434
 Mason,Airport,State House,D35-2,Dem,William Eickmeyer,361
 Mason,Allyn,State House,D35-2,Dem,William Eickmeyer,422
@@ -71037,22 +71007,22 @@ Snohomish,SNOHOMISH CO,State House,D39-2,Rep,Kirk Pearson,24115
 Whatcom,Newhalem,State House,D39-2,Rep,Kirk Pearson,9
 Whatcom,WHATCOM CO,State House,D39-2,Rep,Kirk Pearson,9
 San Juan,Decatur,State House,D40-2,Dem,Jeff Morris,54
-San Juan,Orcas,State House,D40-2,Dem,Jeff Morris,712
-San Juan,Orcas,State House,D40-2,Dem,Jeff Morris,489
-San Juan,Orcas,State House,D40-2,Dem,Jeff Morris,433
-San Juan,Orcas,State House,D40-2,Dem,Jeff Morris,460
-San Juan,Lopez,State House,D40-2,Dem,Jeff Morris,623
-San Juan,Lopez,State House,D40-2,Dem,Jeff Morris,473
+San Juan,Orcas 002,State House,D40-2,Dem,Jeff Morris,712
+San Juan,Orcas 003,State House,D40-2,Dem,Jeff Morris,489
+San Juan,Orcas 004,State House,D40-2,Dem,Jeff Morris,433
+San Juan,Orcas 005,State House,D40-2,Dem,Jeff Morris,460
+San Juan,Lopez 006,State House,D40-2,Dem,Jeff Morris,623
+San Juan,Lopez 007,State House,D40-2,Dem,Jeff Morris,473
 San Juan,Shaw,State House,D40-2,Dem,Jeff Morris,117
 San Juan,Stuart,State House,D40-2,Dem,Jeff Morris,27
-San Juan,San Juan,State House,D40-2,Dem,Jeff Morris,657
-San Juan,San Juan,State House,D40-2,Dem,Jeff Morris,510
-San Juan,San Juan,State House,D40-2,Dem,Jeff Morris,264
-San Juan,San Juan,State House,D40-2,Dem,Jeff Morris,430
-San Juan,San Juan,State House,D40-2,Dem,Jeff Morris,436
+San Juan,San Juan 010,State House,D40-2,Dem,Jeff Morris,657
+San Juan,San Juan 011,State House,D40-2,Dem,Jeff Morris,510
+San Juan,San Juan 012,State House,D40-2,Dem,Jeff Morris,264
+San Juan,San Juan 013,State House,D40-2,Dem,Jeff Morris,430
+San Juan,San Juan 014,State House,D40-2,Dem,Jeff Morris,436
 San Juan,Waldron,State House,D40-2,Dem,Jeff Morris,76
-San Juan,Friday Harbor,State House,D40-2,Dem,Jeff Morris,336
-San Juan,Friday Harbor,State House,D40-2,Dem,Jeff Morris,261
+San Juan,Friday Harbor 101,State House,D40-2,Dem,Jeff Morris,336
+San Juan,Friday Harbor 102,State House,D40-2,Dem,Jeff Morris,261
 San Juan,SAN JUAN CO,State House,D40-2,Dem,Jeff Morris,6358
 Skagit,102,State House,D40-2,Dem,Jeff Morris,189
 Skagit,103,State House,D40-2,Dem,Jeff Morris,120
@@ -72200,24 +72170,24 @@ Grays Harbor,Elma 0302,State House,D35-2,Rep,Randy Neatherlin,177
 Grays Harbor,McCleary 0501,State House,D35-2,Rep,Randy Neatherlin,115
 Grays Harbor,Oakville 0701,State House,D35-2,Rep,Randy Neatherlin,70
 Grays Harbor,GRAYS HARBOR CO,State House,D35-2,Rep,Randy Neatherlin,1361
-Kitsap,BREMERTON,State House,D35-2,Rep,Randy Neatherlin,6
-Kitsap,BREMERTON,State House,D35-2,Rep,Randy Neatherlin,143
-Kitsap,BREMERTON,State House,D35-2,Rep,Randy Neatherlin,131
-Kitsap,BREMERTON,State House,D35-2,Rep,Randy Neatherlin,217
-Kitsap,BREMERTON,State House,D35-2,Rep,Randy Neatherlin,23
-Kitsap,BREMERTON,State House,D35-2,Rep,Randy Neatherlin,304
-Kitsap,BREMERTON,State House,D35-2,Rep,Randy Neatherlin,333
-Kitsap,BREMERTON,State House,D35-2,Rep,Randy Neatherlin,158
+Kitsap,BREMERTON 007,State House,D35-2,Rep,Randy Neatherlin,6
+Kitsap,BREMERTON 013,State House,D35-2,Rep,Randy Neatherlin,143
+Kitsap,BREMERTON 029,State House,D35-2,Rep,Randy Neatherlin,131
+Kitsap,BREMERTON 031,State House,D35-2,Rep,Randy Neatherlin,217
+Kitsap,BREMERTON 032,State House,D35-2,Rep,Randy Neatherlin,23
+Kitsap,BREMERTON 037,State House,D35-2,Rep,Randy Neatherlin,304
+Kitsap,BREMERTON 052,State House,D35-2,Rep,Randy Neatherlin,333
+Kitsap,BREMERTON 054,State House,D35-2,Rep,Randy Neatherlin,158
 Kitsap,SHERIDAN,State House,D35-2,Rep,Randy Neatherlin,62
 Kitsap,ROCKY,State House,D35-2,Rep,Randy Neatherlin,256
 Kitsap,RIDGEWAY,State House,D35-2,Rep,Randy Neatherlin,63
 Kitsap,KITSAP,State House,D35-2,Rep,Randy Neatherlin,9
 Kitsap,POWERLINE,State House,D35-2,Rep,Randy Neatherlin,4
 Kitsap,BAYVIEW,State House,D35-2,Rep,Randy Neatherlin,41
-Kitsap,BREMERTON,State House,D35-2,Rep,Randy Neatherlin,35
+Kitsap,BREMERTON 088,State House,D35-2,Rep,Randy Neatherlin,35
 Kitsap,OLYMPIC,State House,D35-2,Rep,Randy Neatherlin,13
 Kitsap,HOOD,State House,D35-2,Rep,Randy Neatherlin,18
-Kitsap,BREMERTON,State House,D35-2,Rep,Randy Neatherlin,26
+Kitsap,BREMERTON 109,State House,D35-2,Rep,Randy Neatherlin,26
 Kitsap,CHARLAND,State House,D35-2,Rep,Randy Neatherlin,137
 Kitsap,ALPINE,State House,D35-2,Rep,Randy Neatherlin,362
 Kitsap,COUNTRY,State House,D35-2,Rep,Randy Neatherlin,126
@@ -72239,8 +72209,8 @@ Kitsap,SUNNYSLOPE,State House,D35-2,Rep,Randy Neatherlin,281
 Kitsap,MCCORMICK,State House,D35-2,Rep,Randy Neatherlin,493
 Kitsap,DICKENSON,State House,D35-2,Rep,Randy Neatherlin,199
 Kitsap,TWIN,State House,D35-2,Rep,Randy Neatherlin,49
-Kitsap,BREMERTON,State House,D35-2,Rep,Randy Neatherlin,0
-Kitsap,BREMERTON,State House,D35-2,Rep,Randy Neatherlin,1
+Kitsap,BREMERTON 293,State House,D35-2,Rep,Randy Neatherlin,0
+Kitsap,BREMERTON 296,State House,D35-2,Rep,Randy Neatherlin,1
 Kitsap,KITSAP COUNTY,State House,D35-2,Rep,Randy Neatherlin,6725
 Mason,Airport,State House,D35-2,Rep,Randy Neatherlin,313
 Mason,Allyn,State House,D35-2,Rep,Randy Neatherlin,377
@@ -72972,22 +72942,22 @@ Snohomish,WINTER LAKE,State House,D39-2,NP,write-ins,7
 Snohomish,WOODS CREEK,State House,D39-2,NP,write-ins,13
 Snohomish,SNOHOMISH CO,State House,D39-2,NP,write-ins,1190
 San Juan,Decatur,State House,D40-2,NP,write-ins,0
-San Juan,Orcas,State House,D40-2,NP,write-ins,4
-San Juan,Orcas,State House,D40-2,NP,write-ins,9
-San Juan,Orcas,State House,D40-2,NP,write-ins,10
-San Juan,Orcas,State House,D40-2,NP,write-ins,7
-San Juan,Lopez,State House,D40-2,NP,write-ins,17
-San Juan,Lopez,State House,D40-2,NP,write-ins,12
+San Juan,Orcas 002,State House,D40-2,NP,write-ins,4
+San Juan,Orcas 003,State House,D40-2,NP,write-ins,9
+San Juan,Orcas 004,State House,D40-2,NP,write-ins,10
+San Juan,Orcas 005,State House,D40-2,NP,write-ins,7
+San Juan,Lopez 006,State House,D40-2,NP,write-ins,17
+San Juan,Lopez 007,State House,D40-2,NP,write-ins,12
 San Juan,Shaw,State House,D40-2,NP,write-ins,1
 San Juan,Stuart,State House,D40-2,NP,write-ins,0
-San Juan,San Juan,State House,D40-2,NP,write-ins,19
-San Juan,San Juan,State House,D40-2,NP,write-ins,9
-San Juan,San Juan,State House,D40-2,NP,write-ins,6
-San Juan,San Juan,State House,D40-2,NP,write-ins,3
-San Juan,San Juan,State House,D40-2,NP,write-ins,15
+San Juan,San Juan 010,State House,D40-2,NP,write-ins,19
+San Juan,San Juan 011,State House,D40-2,NP,write-ins,9
+San Juan,San Juan 012,State House,D40-2,NP,write-ins,6
+San Juan,San Juan 013,State House,D40-2,NP,write-ins,3
+San Juan,San Juan 014,State House,D40-2,NP,write-ins,15
 San Juan,Waldron,State House,D40-2,NP,write-ins,1
-San Juan,Friday Harbor,State House,D40-2,NP,write-ins,14
-San Juan,Friday Harbor,State House,D40-2,NP,write-ins,1
+San Juan,Friday Harbor 101,State House,D40-2,NP,write-ins,14
+San Juan,Friday Harbor 102,State House,D40-2,NP,write-ins,1
 San Juan,SAN JUAN CO,State House,D40-2,NP,write-ins,128
 King,ALLEN,State House,D41-2,Rep,Erik Fretheim,69
 King,BRIAR,State House,D41-2,Rep,Erik Fretheim,152
