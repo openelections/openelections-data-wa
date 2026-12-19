@@ -1,96 +1,96 @@
 county,precinct,office,district,party,candidate,votes,absentee,election_day
-Douglas,101 Lee School,,,,Registration,644,,
-Douglas,102 Lee School,,,,Registration,801,,
-Douglas,103 E Wen City Hall,,,,Registration,329,,
-Douglas,104 E Wen City Hall,,,,Registration,544,,
-Douglas,105 E Wen City Hall,,,,Registration,301,,
-Douglas,106 Kenroy,,,,Registration,650,,
-Douglas,107 Kenroy,,,,Registration,390,,
-Douglas,108 Kenroy,,,,Registration,360,,
-Douglas,109 E Wen City Hall,,,,Registration,439,,
-Douglas,111 Kenroy School,,,,Registration,350,,
-Douglas,112 E Wen City Hall,,,,Registration,776,,
-Douglas,201 Grant School,,,,Registration,484,,
-Douglas,202 Grant School,,,,Registration,581,,
-Douglas,203 Grant School,,,,Registration,633,,
-Douglas,204 Grant School,,,,Registration,588,,
-Douglas,205 Waterville City Hall,,,,Registration,701,,
-Douglas,206 VBM,,,,Registration,206,,
-Douglas,207 VBM,,,,Registration,89,,
-Douglas,208 VBM,,,,Registration,53,,
-Douglas,209 Rock Island School,,,,Registration,484,,
-Douglas,210 Rock Island School,,,,Registration,286,,
-Douglas,211 VBM,,,,Registration,79,,
-Douglas,212 VBM,,,,Registration,46,,
-Douglas,213 VBM,,,,Registration,79,,
-Douglas,214 VBM,,,,Registration,11,,
-Douglas,215 E Wen City Hall,,,,Registration,251,,
-Douglas,216 Grant School,,,,Registration,427,,
-Douglas,218 Kenroy,,,,Registration,557,,
-Douglas,301 Lee School,,,,Registration,1120,,
-Douglas,302 Lee School,,,,Registration,902,,
-Douglas,303 VBM,,,,Registration,420,,
-Douglas,304 VBM,,,,Registration,123,,
-Douglas,305 VBM,,,,Registration,283,,
-Douglas,306 VBM,,,,Registration,25,,
-Douglas,307 VBM,,,,Registration,70,,
-Douglas,308 VBM,,,,Registration,37,,
-Douglas,309 Mansfield Hall,,,,Registration,111,,
-Douglas,310 Mansfield Hall,,,,Registration,209,,
-Douglas,311 Orondo,,,,Registration,511,,
-Douglas,312 VBM,,,,Registration,41,,
-Douglas,313 VBM,,,,Registration,64,,
-Douglas,314 Coulee Dam Hall,,,,Registration,130,,
-Douglas,316 Lee School,,,,Registration,683,,
-Douglas,317 Kenroy,,,,Registration,409,,
-Douglas,319 Grant School,,,,Registration,752,,
-Douglas,999 DOUGLAS WA,,,,Registration,17029,,
-Douglas,101 Lee School,,,,Cast,506,133,373
-Douglas,102 Lee School,,,,Cast,613,153,460
-Douglas,103 E Wen City Hall,,,,Cast,242,62,180
-Douglas,104 E Wen City Hall,,,,Cast,436,94,342
-Douglas,105 E Wen City Hall,,,,Cast,213,85,128
-Douglas,106 Kenroy School,,,,Cast,506,179,327
-Douglas,107 Kenroy School,,,,Cast,290,84,206
-Douglas,108 Kenroy School,,,,Cast,271,95,176
-Douglas,109 E Wen City Hall,,,,Cast,328,104,224
-Douglas,111 Kenroy School,,,,Cast,287,90,197
-Douglas,112 E Wen City Hall,,,,Cast,644,196,448
-Douglas,201 Grant School,,,,Cast,347,118,229
-Douglas,202 Grant School,,,,Cast,422,110,312
-Douglas,203 Grant School,,,,Cast,498,165,333
-Douglas,204 Grant School,,,,Cast,426,87,339
-Douglas,205 Waterville City Hall,,,,Cast,578,120,458
-Douglas,206 VBM,,,,Cast,170,164,6
-Douglas,207 VBM,,,,Cast,74,70,4
-Douglas,208 VBM,,,,Cast,43,43,0
-Douglas,209 Rock Island School,,,,Cast,373,91,282
-Douglas,210 Rock Island School,,,,Cast,166,59,107
-Douglas,211 VBM,,,,Cast,66,65,1
-Douglas,212 VBM,,,,Cast,40,40,0
-Douglas,213 VBM,,,,Cast,70,68,2
-Douglas,214 VBM,,,,Cast,8,6,2
-Douglas,215 E Wen City Hall,,,,Cast,176,44,132
-Douglas,216 Grant School,,,,Cast,319,103,216
-Douglas,218 Kenroy School,,,,Cast,420,121,299
-Douglas,301 Lee School,,,,Cast,975,246,729
-Douglas,302 Lee School,,,,Cast,780,169,611
-Douglas,303 VBM,,,,Cast,325,108,217
-Douglas,304 VBM,,,,Cast,105,103,2
-Douglas,305 VBM,,,,Cast,228,221,7
-Douglas,306 VBM,,,,Cast,22,20,2
-Douglas,307 VBM,,,,Cast,60,60,0
-Douglas,308 VBM,,,,Cast,34,32,2
-Douglas,309 Mansfield Hall,,,,Cast,105,18,87
-Douglas,310 Mansfield Hall,,,,Cast,175,48,127
-Douglas,311 Orondo,,,,Cast,420,51,369
-Douglas,312 VBM,,,,Cast,30,15,15
-Douglas,313 VBM,,,,Cast,52,22,30
-Douglas,314 Coulee Dam Hall,,,,Cast,115,94,21
-Douglas,316 Lee School,,,,Cast,583,149,434
-Douglas,317 Kenroy School,,,,Cast,330,104,226
-Douglas,319 Grant School,,,,Cast,612,149,463
-Douglas,999 DOUGLAS WA,,,,Cast,13483,4358,9125
+Douglas,101 Lee School,Registration,,,Registration,644,,
+Douglas,102 Lee School,Registration,,,Registration,801,,
+Douglas,103 E Wen City Hall,Registration,,,Registration,329,,
+Douglas,104 E Wen City Hall,Registration,,,Registration,544,,
+Douglas,105 E Wen City Hall,Registration,,,Registration,301,,
+Douglas,106 Kenroy,Registration,,,Registration,650,,
+Douglas,107 Kenroy,Registration,,,Registration,390,,
+Douglas,108 Kenroy,Registration,,,Registration,360,,
+Douglas,109 E Wen City Hall,Registration,,,Registration,439,,
+Douglas,111 Kenroy School,Registration,,,Registration,350,,
+Douglas,112 E Wen City Hall,Registration,,,Registration,776,,
+Douglas,201 Grant School,Registration,,,Registration,484,,
+Douglas,202 Grant School,Registration,,,Registration,581,,
+Douglas,203 Grant School,Registration,,,Registration,633,,
+Douglas,204 Grant School,Registration,,,Registration,588,,
+Douglas,205 Waterville City Hall,Registration,,,Registration,701,,
+Douglas,206 VBM,Registration,,,Registration,206,,
+Douglas,207 VBM,Registration,,,Registration,89,,
+Douglas,208 VBM,Registration,,,Registration,53,,
+Douglas,209 Rock Island School,Registration,,,Registration,484,,
+Douglas,210 Rock Island School,Registration,,,Registration,286,,
+Douglas,211 VBM,Registration,,,Registration,79,,
+Douglas,212 VBM,Registration,,,Registration,46,,
+Douglas,213 VBM,Registration,,,Registration,79,,
+Douglas,214 VBM,Registration,,,Registration,11,,
+Douglas,215 E Wen City Hall,Registration,,,Registration,251,,
+Douglas,216 Grant School,Registration,,,Registration,427,,
+Douglas,218 Kenroy,Registration,,,Registration,557,,
+Douglas,301 Lee School,Registration,,,Registration,1120,,
+Douglas,302 Lee School,Registration,,,Registration,902,,
+Douglas,303 VBM,Registration,,,Registration,420,,
+Douglas,304 VBM,Registration,,,Registration,123,,
+Douglas,305 VBM,Registration,,,Registration,283,,
+Douglas,306 VBM,Registration,,,Registration,25,,
+Douglas,307 VBM,Registration,,,Registration,70,,
+Douglas,308 VBM,Registration,,,Registration,37,,
+Douglas,309 Mansfield Hall,Registration,,,Registration,111,,
+Douglas,310 Mansfield Hall,Registration,,,Registration,209,,
+Douglas,311 Orondo,Registration,,,Registration,511,,
+Douglas,312 VBM,Registration,,,Registration,41,,
+Douglas,313 VBM,Registration,,,Registration,64,,
+Douglas,314 Coulee Dam Hall,Registration,,,Registration,130,,
+Douglas,316 Lee School,Registration,,,Registration,683,,
+Douglas,317 Kenroy,Registration,,,Registration,409,,
+Douglas,319 Grant School,Registration,,,Registration,752,,
+Douglas,999 DOUGLAS WA,Registration,,,Registration,17029,,
+Douglas,101 Lee School,Cast,,,Cast,506,133,373
+Douglas,102 Lee School,Cast,,,Cast,613,153,460
+Douglas,103 E Wen City Hall,Cast,,,Cast,242,62,180
+Douglas,104 E Wen City Hall,Cast,,,Cast,436,94,342
+Douglas,105 E Wen City Hall,Cast,,,Cast,213,85,128
+Douglas,106 Kenroy School,Cast,,,Cast,506,179,327
+Douglas,107 Kenroy School,Cast,,,Cast,290,84,206
+Douglas,108 Kenroy School,Cast,,,Cast,271,95,176
+Douglas,109 E Wen City Hall,Cast,,,Cast,328,104,224
+Douglas,111 Kenroy School,Cast,,,Cast,287,90,197
+Douglas,112 E Wen City Hall,Cast,,,Cast,644,196,448
+Douglas,201 Grant School,Cast,,,Cast,347,118,229
+Douglas,202 Grant School,Cast,,,Cast,422,110,312
+Douglas,203 Grant School,Cast,,,Cast,498,165,333
+Douglas,204 Grant School,Cast,,,Cast,426,87,339
+Douglas,205 Waterville City Hall,Cast,,,Cast,578,120,458
+Douglas,206 VBM,Cast,,,Cast,170,164,6
+Douglas,207 VBM,Cast,,,Cast,74,70,4
+Douglas,208 VBM,Cast,,,Cast,43,43,0
+Douglas,209 Rock Island School,Cast,,,Cast,373,91,282
+Douglas,210 Rock Island School,Cast,,,Cast,166,59,107
+Douglas,211 VBM,Cast,,,Cast,66,65,1
+Douglas,212 VBM,Cast,,,Cast,40,40,0
+Douglas,213 VBM,Cast,,,Cast,70,68,2
+Douglas,214 VBM,Cast,,,Cast,8,6,2
+Douglas,215 E Wen City Hall,Cast,,,Cast,176,44,132
+Douglas,216 Grant School,Cast,,,Cast,319,103,216
+Douglas,218 Kenroy School,Cast,,,Cast,420,121,299
+Douglas,301 Lee School,Cast,,,Cast,975,246,729
+Douglas,302 Lee School,Cast,,,Cast,780,169,611
+Douglas,303 VBM,Cast,,,Cast,325,108,217
+Douglas,304 VBM,Cast,,,Cast,105,103,2
+Douglas,305 VBM,Cast,,,Cast,228,221,7
+Douglas,306 VBM,Cast,,,Cast,22,20,2
+Douglas,307 VBM,Cast,,,Cast,60,60,0
+Douglas,308 VBM,Cast,,,Cast,34,32,2
+Douglas,309 Mansfield Hall,Cast,,,Cast,105,18,87
+Douglas,310 Mansfield Hall,Cast,,,Cast,175,48,127
+Douglas,311 Orondo,Cast,,,Cast,420,51,369
+Douglas,312 VBM,Cast,,,Cast,30,15,15
+Douglas,313 VBM,Cast,,,Cast,52,22,30
+Douglas,314 Coulee Dam Hall,Cast,,,Cast,115,94,21
+Douglas,316 Lee School,Cast,,,Cast,583,149,434
+Douglas,317 Kenroy School,Cast,,,Cast,330,104,226
+Douglas,319 Grant School,Cast,,,Cast,612,149,463
+Douglas,999 DOUGLAS WA,Cast,,,Cast,13483,4358,9125
 Douglas,101 Lee School,President,,D,John Kerry,131,34,97
 Douglas,102 Lee School,President,,D,John Kerry,218,58,160
 Douglas,103 E Wen City Hall,President,,D,John Kerry,97,21,76
