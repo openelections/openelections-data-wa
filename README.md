@@ -95,3 +95,33 @@ The result CSVs contain the following fields:
 * reporting_level - Either "state" for contest-wide results or "county" for county-level results.
 * jurisdiction - Either "Washington" for contest-wide results or the county name for county-level results.
 * votes - Number of votes for the jurisdiction.  
+
+## Results converted from SoS exports (2002 and later)
+
+Election results from 2002 onward were converted from files downloaded from the Washington Secretary of State (raw files live in the [openelections-sources-wa](https://github.com/openelections/openelections-sources-wa) repo). Files are named by election date, e.g. `2012/20121106__wa__general__precinct.csv` or by county where the source was by county (e.g. `2006/20061107__wa__general__kittias__precinct.csv`).
+
+County- and precinct-level results converted directly from the SoS exports (recent county/precinct files, e.g. `2020/20201103__wa__general__precinct.csv` and `2026/20261103__wa__general__precinct.csv`) carry these fields:
+
+* county - County name, without the "County" suffix.
+* precinct_code, precinct - Precinct ID and precinct name (identical in most SoS exports).
+* office - Office or ballot measure name as reported by the county.
+* district - Congressional or legislative district number when included in the office name; otherwise blank.
+* party - Party label as reported ("(Prefers ...)" in recent years; codes in older files).
+* candidate - Candidate or choice name; includes summary choices: `Ballots Cast`, `Over Votes`, `Under Votes`, and (in some counties) `Registered Voters`.
+* votes - Number of votes for the choice. A blank cell in recent SoS exports means the value was not reported (not zero); as a result, some precinct-level sums fall slightly short of county totals.
+
+## Data quality
+
+The automated [data tests](https://github.com/openelections/data-tests) run on every push (see badge above): duplicate entries, missing values in the required county/precinct/office columns, file format, and vote breakdown totals. All four suites pass as of December 2026.
+
+Recent cleanups, each verified against the raw SoS sources in openelections-sources-wa:
+
+* 2019, 2014: removed 20,898 exact-duplicate rows from the 2019 general and 2014 general/primary precinct files.
+* 2012: disambiguated contests collapsed by the original conversion pipeline (King/Snohomish CD1 full-term vs. 1-month short-term races, Superior Court Judge positions in 8 counties, Douglas SJR 8221 vs. SJR 8223, Cowlitz presidential write-in names and LD19 Position 2 rows, Mason/Okanogan PUD districts, and 73 phantom Grays Harbor write-in rows).
+* 2006: disambiguated 12 precinct names shared by distinct physical precincts (renamed using the SoS precinct IDs, e.g. the three "W Clarkston 1" precincts are now IDs 501/502/503), and dropped 30 all-blank King rows.
+* 2010: restored lost party/candidate/district labels on six Pierce County US House rows (Tacoma precincts 27304-27306).
+* 2004 Clark: restored 124 lost precinct names on the LD17 Position 2 rows (Wallace, Rhine), recovered from the identical precinct sequence of the Position 1 (Dunn) block.
+* 2000-2006: filled the office column on 1,924 per-precinct Registration/Ballots rows, dropped 316 county/district subtotal rows with an empty precinct, and restored the missing county name on 173 Clark total rows.
+* 2026: county- and precinct-level results converted from the November 3, 2026 general election exports, with consecutive-whitespace artifacts cleaned.
+
+Known source-data quirks (not fixable at precinct level): the 2026 SoS precinct leaves ~10,400 cells unreported (blank, not zero) so precinct sums fall slightly short of county totals; the 2004 Chelan Condotta (LD12-1) county total row contradicts its per-precinct sums; and 2004 Ferry/Kittias totals exceed per-precinct sums by a few votes.
